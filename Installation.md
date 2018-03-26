@@ -22,7 +22,7 @@ $ docker run -it --rm -v $BINARY:/data \
 - `$GOARCH` - 預設為 `amd64`
 
 
-### Example: 
+### Example
 
 安裝在 Ubuntu
 
