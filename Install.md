@@ -1,5 +1,3 @@
-## Install
-
 安裝的過程中, 必須要指定執行的系統 `$GOOS` 及 `$GOARCH`, 支援的參數可 [參考這篇](https://golang.org/doc/install/source#environment)
 
 ```shell
