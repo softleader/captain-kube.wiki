@@ -20,3 +20,12 @@ $ docker run -it --rm -v $BINARY:/data \
 - `$BINARY` - 安裝的目錄, 如 `/usr/local/bin`
 - `$GOOS` - 預設為 `linux`, 若輸入 `macos` 則自動轉換為 `darwin`
 - `$GOARCH` - 預設為 `amd64`
+
+
+### Example: 
+
+安裝在 Ubuntu
+
+```shell
+$ docker run -it --rm -v /usr/local/bin:/data softleader/captain-kube
+```
