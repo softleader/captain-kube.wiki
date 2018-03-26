@@ -1,1 +1,1 @@
-![](./doc/overview.svg)
+![](https://github.com/softleader/captain-kube/blob/master/doc//overview.svg)
