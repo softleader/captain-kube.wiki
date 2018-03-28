@@ -9,7 +9,7 @@
 透過 docker 進行打包
 
 ```
-$ docker pull softleader/captain-kube
+$ docker pull softleader/captain-kube:{tag}
 ```
 
 - `softleader/captain-kube:latest` - 每次都以 captain-kube 當前的 master branch 去 Build
