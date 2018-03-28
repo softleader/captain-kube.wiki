@@ -1,6 +1,7 @@
 ## Download Release
 
-[Release Page](https://github.com/softleader/captain-kube/releases) 提供了 Linux 跟 macOS 的 binary, Windows 的系統請參考 [Manually](#manually) 章節打包
+Download your preferred flavor from the releases page and install manually.
+> Windows 的系統請參考 [Manually](#manually) 章節打包
 
 ## Manually
 
