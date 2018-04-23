@@ -1,45 +1,24 @@
-## Download Release
+## Set up the installation environment
 
-Download your preferred flavor from the releases page and install manually.
-> Windows 的系統請參考 [Manually](#manually) 章節打包
+1. 下載 Captain Kube image.
 
-## Manually
-
-> 打包的過程中, 必須要指定執行的系統 `$GOOS` 及 `$GOARCH`, 支援的參數可 [參考這篇](https://golang.org/doc/install/source#environment)
-
-透過 docker 進行打包
-
-```
-$ docker pull softleader/captain-kube:{tag}
+```sh
+$ docker pull hub.softleader.com.tw/captain-kube
 ```
 
-- `softleader/captain-kube:latest` - 每次都以 captain-kube 當前的 master branch 去 Build
-- `softleader/captain-kube:{tag}` - 以指定 tag 去 Build
+2. 決定一個執行 Captain Kube 的目錄, 如 `/.captain-kube`
 
-### Install
-
-```shell
-$ docker run -it --rm -v $BINARY:/data \
-	softleader/captain-kube \
-	GOOS=$GOOS GOARCH=$GOARCH
+```sh
+$ mkdir /.captain-kube && cd /.captain-kube
 ```
 
-- `$BINARY` - 安裝的目錄, 如 `/usr/local/bin`
-- `$GOOS` - 預設為 `linux`, 若輸入 `macos` 則自動轉換為 `darwin`
-- `$GOARCH` - 預設為 `amd64`
+3. 產生 configuration files.
 
-### Example
-
-安裝在 Ubuntu
-
-```shell
-$ docker run -it --rm -v /usr/local/bin:/data softleader/captain-kube
+```sh
+$ docker run -it --rm -v "$(pwd)":/data hub.softleader.com.tw/captain-kube sh initial.sh
 ```
 
-安裝在 Windows
+4. 在 `./captain-kube` 下就會有以下檔案:
 
-```shell
-#Windows PowerShell
-
-$ docker run -it --rm -v "$(pwd)":/data softleader/captain-kube GOOS=windows
-```
+- `hosts` - Kubernetes Master Node 的定義檔
+- `docker-compose.yml` - 啟動 captain-kube 的描述檔
