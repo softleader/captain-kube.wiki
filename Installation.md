@@ -43,8 +43,7 @@ $ docker run -it --rm -v "$(pwd)":/data hub.softleader.com.tw/captain-kube sh /i
 <客戶端_Registry_參數>
 ```
 
-5. 修改 `/<installation_directory>/docker-compose.yml`, 將檔案中的 `<path>` 填入 `<installation_directory>`
-
+5. 修改 `/<installation_directory>/docker-compose.yml`, 填入檔案中的 `<installation_directory>`
 6. 啟動 Captain-Kube
 
 ```
