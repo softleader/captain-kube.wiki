@@ -1,5 +1,3 @@
-## Set up the installation environment
-
 1. 下載 Captain Kube image.
 
 ```sh
