@@ -55,4 +55,4 @@ Replace 檔案中 `<path>` 成當前目錄
 $ docker-compose up -d
 ```
 
-> 執行前起確保已經[安裝好 docker-compose](https://github.com/softleader/captain-kube/wiki/Docker-Compose)
+> 執行前起確保已經安裝好 [docker-compose](https://github.com/softleader/captain-kube/wiki/Docker-Compose)
