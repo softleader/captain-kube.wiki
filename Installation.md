@@ -45,4 +45,4 @@ $ docker run -it --rm -v "$(pwd)":/data hub.softleader.com.tw/captain-kube sh /i
 <客戶端_Registry_參數>
 ```
 
-以上修改 XXX_IP_address 及參數中以小括號 `<...>` 匡起來的變數
+以上修改 XXX_IP_address 及參數中以中括號 `<...>` 匡起來的變數
