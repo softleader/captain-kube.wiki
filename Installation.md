@@ -18,7 +18,7 @@ $ mkdir /.captain-kube && cd /.captain-kube
 $ docker run -it --rm -v "$(pwd)":/data hub.softleader.com.tw/captain-kube sh initial.sh
 ```
 
-4. 在 `./captain-kube` 下就會有以下檔案:
+在當前目錄 (如 `./captain-kube`) 下就會有以下檔案:
 
 - `hosts` - Kubernetes Master Node 的定義檔
 - `docker-compose.yml` - 啟動 captain-kube 的描述檔
