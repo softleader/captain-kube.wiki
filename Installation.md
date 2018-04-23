@@ -46,3 +46,15 @@ $ docker run -it --rm -v "$(pwd)":/data hub.softleader.com.tw/captain-kube sh /i
 ```
 
 以上修改 XXX_IP_address 及參數中以中括號 `<...>` 匡起來的變數
+
+5. 修改 `/<installation_directory>/docker-compose.yml`
+
+Replace 檔案中 `<path>` 成當前目錄
+
+6. 啟動 Captain-Kube
+
+```
+$ docker-compose up -d
+```
+
+> 執行前起確保已經安裝 docker-compose
