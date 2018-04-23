@@ -21,7 +21,7 @@ $ docker run -it --rm -v "$(pwd)":/data hub.softleader.com.tw/captain-kube sh /i
 - `hosts` - Kubernetes Master Node 的定義檔
 - `docker-compose.yml` - 啟動 captain-kube 的描述檔
 
-4. 修改 `/<installation_directory>/hosts`, 填入 `<XXX_IP_address> 及 `<XXX_參數>` 中以中括號 `<...>` 匡起來的變數
+4. 修改 `/<installation_directory>/hosts`, 填入 `<XXX_IP_address>` 及 `<XXX_參數>` 中以中括號 `<...>` 匡起來的變數
 
 ```
 [uat]
