@@ -3,7 +3,7 @@
 1. Copy Docker Compose:
 
 ```sh
-$ docker run -it --rm -v "$(pwd)":/usr/local/bin hub.softleader.com.tw/captain-kube cp /docker-compose /data
+$ docker run -it --rm -v /usr/local/bin:/data hub.softleader.com.tw/captain-kube cp /docker-compose /data
 ```
 
 2. Apply executable permissions to the binary:
