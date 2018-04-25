@@ -26,19 +26,19 @@
 
 - `user` - 登入 ICP 的使用者
 - `pass` - 登入 ICP 的密碼
-- `account` 登入 ICP 帳號, 可以下 `bx pr login` 查詢:
+- `account` 登入 ICP 帳號, 可以下 `bx pr login` 查詢, 如下述範例 `ICP Account` 即為 ICP 帳號:
 
 	```sh
-$ bx pr login
-API endpoint: https://192.168.1.93:8443
-
-Username> admin
-
-Password>
-Authenticating...
-OK
-
-Select an account:
-1. ICP Account (id-icp-account)
-Enter a number>
+	$ bx pr login
+	API endpoint: https://192.168.1.93:8443
+	
+	Username> admin
+	
+	Password>
+	Authenticating...
+	OK
+	
+	Select an account:
+	1. ICP Account (id-icp-account)
+	Enter a number>
 	```
