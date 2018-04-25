@@ -1,19 +1,19 @@
 1. 下載 Captain Kube image.
 
 	```sh
-	docker pull hub.softleader.com.tw/captain-kube
+	$ docker pull hub.softleader.com.tw/captain-kube
 	```
 
 1. 決定/建立 `<installation_directory>` 並 cd 到開目錄, 如 `/.captain-kube`
 
 	```sh
-	mkdir /.captain-kube && cd /.captain-kube
+	$ mkdir /.captain-kube && cd /.captain-kube
 	```
 
 1. 在 `/<installation_directory>` 下產生 configuration files.
 
 	```sh
-	docker run -it --rm -v "$(pwd)":/data hub.softleader.com.tw/captain-kube sh /initial.sh
+	$ docker run -it --rm -v "$(pwd)":/data hub.softleader.com.tw/captain-kube sh /initial.sh
 	```
 
 	- `hosts` - Kubernetes Master Node 的定義檔
@@ -24,7 +24,7 @@
 1. 啟動 Captain-Kube
 
 	```
-	docker-compose up -d
+	$ docker-compose up -d
 	```
 
 	> 執行前起確保已經安裝好 [Docker Compose](https://github.com/softleader/captain-kube/wiki/Docker-Compose)
