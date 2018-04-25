@@ -10,7 +10,7 @@
 	mkdir /.captain-kube && cd /.captain-kube
 	```
 
-1. 在 `/<installation_directory>` 產生 configuration files.
+1. 在 `/<installation_directory>` 下產生 configuration files.
 
 	```sh
 	docker run -it --rm -v "$(pwd)":/data hub.softleader.com.tw/captain-kube sh /initial.sh
