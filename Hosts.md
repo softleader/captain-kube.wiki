@@ -1,19 +1,44 @@
+## Standard environment
+
+一個標準的 Hosts 檔案結構如下:
+
 ```
 [uat]
-<UAT_IP_address>
+1.1.1.1
 
 [uat:vars]
 <UAT_參數>
 
 [prod]
-<PROD_IP_address>
+2.2.2.2
 
 [prod:vars]
 <PROD_參數>
-
-[registry]
-<客戶端_Registry_IP_address>
-
-[registry:vars]
-<客戶端_Registry_參數>
 ```
+
+## IP Address
+
+`1.1.1.1` 及 `2.2.2.2` 要置換成客戶 UAT/Prod 的 Kubernetes Master 的 IP 位置
+
+## Vars
+
+`<XXX_參數>` 中有許多中括號匡起的變數, 均要置換成客戶的環境配置, 以下列出比較難查明的變數值:
+
+- `user` - 登入 ICP 的使用者
+- `pass` - 登入 ICP 的密碼
+- `account` 登入 ICP 帳號, 可以下 `bx pr login` 查詢:
+
+	```sh
+$ bx pr login
+API endpoint: https://192.168.1.93:8443
+
+Username> admin
+
+Password>
+Authenticating...
+OK
+
+Select an account:
+1. ICP Account (id-icp-account)
+Enter a number>
+	```
