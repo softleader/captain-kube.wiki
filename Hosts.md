@@ -24,9 +24,10 @@
 
 `<XXX_參數>` 中有許多中括號匡起的變數, 均要置換成客戶的環境配置, 以下列出比較難查明的變數值:
 
+- `token` - Kubectl token, 可以下 `$ kubectl config view` 查詢
 - `user` - 登入 ICP 的使用者
 - `pass` - 登入 ICP 的密碼
-- `account` 登入 ICP 帳號, 可以下 `bx pr login` 查詢, 如下述範例 `ICP Account` 即為 ICP 帳號:
+- `account` - 登入 ICP 帳號, 可以下 `$ bx pr login` 查詢, 如下述範例 `ICP Account` 即為 ICP 帳號:
 
 	```sh
 	$ bx pr login
