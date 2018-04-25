@@ -22,8 +22,10 @@
 
 ## Vars
 
-`<XXX_參數>` 中有許多中括號匡起的變數, 均要置換成客戶的環境配置, 以下列出比較難查明的變數值:
+`<XXX_參數>` 中有許多中括號匡起的變數, 均要置換成客戶的環境配置:
 
+- `ansible_ssh_user` - ssh 到該 ip 的登入帳號, **建議以 root 登入**
+- `ansible_ssh_pass` - ssh 密碼
 - `token` - Kubectl token, 可以下 `$ kubectl config view` 查詢
 - `user` - 登入 ICP 的使用者
 - `pass` - 登入 ICP 的密碼
