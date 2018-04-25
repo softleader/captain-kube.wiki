@@ -4,7 +4,7 @@
 	docker pull hub.softleader.com.tw/captain-kube
 	```
 
-1. 決定/建立 `<installation_directory>` 並 cd 到開目錄, 這也是未來執行 Captain Kube 的目錄, 如 `/.captain-kube`
+1. 決定/建立 `<installation_directory>` 並 cd 到開目錄, 如 `/.captain-kube`
 
 	```sh
 	mkdir /.captain-kube && cd /.captain-kube
