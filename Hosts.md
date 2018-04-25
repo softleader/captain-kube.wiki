@@ -26,10 +26,10 @@
 
 - `ansible_ssh_user` - ssh 到該 ip 的登入帳號, **建議以 root 登入**
 - `ansible_ssh_pass` - ssh 密碼
-- `token` - Kubectl token, 可以下 `$ kubectl config view` 查詢
-- `user` - 登入 ICP 的使用者
-- `pass` - 登入 ICP 的密碼
-- `account` - 登入 ICP 帳號, 可以下 `$ bx pr login` 查詢, 如下述範例 `ICP Account` 即為 ICP 帳號:
+- `kubectl_cluster_name` - 下 `$ kubectl config view` 查詢
+- `kubectl_user` - 下 `$ kubectl config view` 查詢
+- `kubectl_pass` - 下 `$ kubectl config view` 查詢
+- `icp_account` - 登入 ICP 帳號, 可以下 `$ bx pr login` 查詢, 如下述範例 `ICP Account` 即為 ICP 帳號:
 
 	```sh
 	$ bx pr login
