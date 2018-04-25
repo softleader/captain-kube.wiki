@@ -2,19 +2,19 @@
 
 1. Copy Docker Compose:
 
-```sh
-$ docker run -it --rm -v /usr/local/bin:/data hub.softleader.com.tw/captain-kube cp /docker-compose /data
-```
+	```sh
+	$ docker run -it --rm -v /usr/local/bin:/data hub.softleader.com.tw/captain-kube cp /docker-compose /data
+	```
 
-2. Apply executable permissions to the binary:
+1. Apply executable permissions to the binary:
 
-```sh
-$ sudo chmod +x /usr/local/bin/docker-compose
-```
+	```sh
+	$ sudo chmod +x /usr/local/bin/docker-compose
+	```
 
-3. Test the installation.
+1. Test the installation.
 
-```sh
-$ docker-compose --version
-docker-compose version 1.21.0, build 1719ceb
-```
+	```sh
+	$ docker-compose --version
+	docker-compose version 1.21.0, build 1719ceb
+	```
