@@ -2,7 +2,7 @@
 
 ## Captain-Kube
 
-Captain-Kube 主要目的是要減少客戶端程式過版的步驟, 以及降低人為操作的錯誤率, Captain-Kube 也支援了多種 Kubernetes base 的 Container management system, 包含 pure Kubernetes, 或 IBM ICP
+Captain-Kube 主要目的是要減少客戶端程式過版的步驟, 以及降低人為操作的錯誤率, Captain-Kube 也支援了多種 Kubernetes base 的 Container management system, 包含 Kubernetes, 或 IBM Cloud Private (ICP)
 
 ## Charts
 
