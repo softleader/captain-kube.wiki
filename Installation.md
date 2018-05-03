@@ -17,7 +17,7 @@
 	```
 
 	- `hosts` - Kubernetes Master Node 的定義檔
-	- `daemon.yaml` - captain-kube 的設定檔
+	- `daemon.yaml` - captain-kube 的設定檔, 參考 [daemon.yaml](https://github.com/softleader/captain-kube/wiki/Daemon.yaml) 檔案說明.
 	- `docker-compose.yml` - 啟動 captain-kube 的描述檔
 	- `upgrade.sh` - captain-kube 的更新 shell
 
