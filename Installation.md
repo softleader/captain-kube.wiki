@@ -17,7 +17,9 @@
 	```
 
 	- `hosts` - Kubernetes Master Node 的定義檔
+	- `daemon.yaml` - captain-kube 的設定檔
 	- `docker-compose.yml` - 啟動 captain-kube 的描述檔
+	- `upgrade.sh` - captain-kube 的更新 shell
 
 1. 修改 `/<installation_directory>/hosts`, 填入 `<XXX_IP_address>` 及 `<XXX_參數>` 中以中括號 `<...>` 匡起來的變數, 參考 [Hosts](https://github.com/softleader/captain-kube/wiki/Hosts) 檔案說明.
 1. 修改 `/<installation_directory>/docker-compose.yml` 中的 `<installation_directory>`
