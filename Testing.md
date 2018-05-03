@@ -6,7 +6,7 @@ Captain Kube 提供了一個 testing 頁面, 可以用來測試各 hosts 之間�
 $ curl -X POST \
      -H 'Captain-Kube: {"inventory":"hosts","verbose":true}' \
      http://localhost:10080/testing
-``
+```
 
 ### In Browser
 
