@@ -28,3 +28,4 @@
 	```
 
 	> 執行前起確保已經安裝好 [Docker Compose](https://github.com/softleader/captain-kube/wiki/Docker-Compose)
+1. 請繼續參考[Testing](https://github.com/softleader/captain-kube/wiki/Testing)章節確認安裝的環境是否正常
