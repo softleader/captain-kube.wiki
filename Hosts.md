@@ -3,22 +3,28 @@
 一個標準的 Hosts 檔案結構如下:
 
 ```
-[uat]
+[staging]
 1.1.1.1
 
-[uat:vars]
+[staging:vars]
 <UAT_參數>
 
-[prod]
+[production]
 2.2.2.2
 
-[prod:vars]
+[production:vars]
+<PROD_參數>
+
+[registry]
+3.3.3.3
+
+[registry:vars]
 <PROD_參數>
 ```
 
 ## IP Address
 
-`1.1.1.1` 及 `2.2.2.2` 要置換成客戶 UAT/Prod 的 Kubernetes Master 的 IP 位置
+`1.1.1.1` 及 `2.2.2.2` 及 `3.3.3.3` 要置換成客戶 Registry 及 Staging/Production 的 Kubernetes Master 的 IP 位置
 
 ## Vars
 
