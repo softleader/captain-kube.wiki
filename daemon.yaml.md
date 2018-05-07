@@ -8,9 +8,9 @@ $ cd <installation_directory> && docker-compose restart
 
 - 完成 [Installation](https://github.com/softleader/captain-kube/wiki/Installation) 章節
 
-## defaultValue
+## Default Value
 
-defulatValue 中列出客戶的環境設定, 以方便頁面操作使用, 以下列出 **建議** 依照客戶調整的參數:
+`.defulatValue` 中列出客戶的環境設定, 以方便頁面操作使用, 以下列出 **建議** 依照客戶調整的參數:
 
 - `namespace` - 客戶端部署在 K8s 上的 namespace, 如: gardenia
 - `registry` - 客戶的 Private Registry 的 hostname
