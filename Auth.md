@@ -24,7 +24,7 @@ nginx 的設定檔放在 `/<installation_directory>/auth/nginx.conf`
 
 依照下列步驟調整 `nginx.conf` 開啟 SSL
 
-1. 將 `listen` 從 `80` 改 `443 sll`
-1. 移除 `server_name` 的註解
+1. 將 `listen` 從 `80` 改 `443 ssl`
+1. 移除 `server_name` 的註解, 修改成你憑證的 domain
 1. 移除所有 `ssl_` 開頭的註解
 1. 在 `/<installation_directory>/auth` 下放入你的 `domain.crt` 及 `domain.key`
