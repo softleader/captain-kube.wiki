@@ -8,7 +8,7 @@ nginx 的設定檔放在 `/<installation_directory>/auth/nginx.conf`
 
 ### Basic Auth
 
-依照下列步驟調整 `nginx.conf` 開啟 Basic Auth 
+依照下列步驟調整 `nginx.conf` 來開啟 Basic Auth 
 
 1. 將 `auth_basic` 及 `auth_basic_user_file` 註解移除
 1. 建立 user, password, 在 `/<installation_directory>` 下執行:
@@ -22,7 +22,7 @@ nginx 的設定檔放在 `/<installation_directory>/auth/nginx.conf`
 
 ### SSL
 
-依照下列步驟調整 `nginx.conf` 開啟 SSL
+依照下列步驟調整 `nginx.conf` 來開啟 SSL
 
 1. 將 `listen` 從 `80` 改 `443 ssl`
 1. 移除 `server_name` 的註解, 修改成你憑證的 domain
