@@ -22,7 +22,7 @@ nginx 的設定檔放在 `/<installation_directory>/auth/nginx.conf`
 
 #### 介接客戶其他的認證服務
 
-如果不想使用 Basic Auth, 而要介接客戶的 LDAP/AD 等其他內部 SSO 服務, 則一律從 Nginx 上著手調整整合, 或將 Nginx 置換成你熟悉的 proxy 如 Apache http server, Captain-Kube 本身不提供 native auth
+如果不想使用 Basic Auth, 而要介接客戶的 LDAP/AD 等其他內部 SSO 服務, 則一律從 nginx 上著手調整整合, 或將 nginx 置換成你熟悉的 proxy 如 Apache http server, Captain-Kube 本身不提供 native auth
 
 ### SSL
 
