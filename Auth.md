@@ -1,1 +1,7 @@
-Captain Kube 提供的預設的 `docker-compose.yml` 中, 已經事先放了 nginx proxy, 當你完成 [Installation](https://github.com/softleader/captain-kube/wiki/Installation) 章節後你可以在 `/<installation_directory>/auth/` 下找到相關的設定檔案
+## Prerequisites
+
+- 完成 [Installation](https://github.com/softleader/captain-kube/wiki/Installation) 章節
+
+## Nginx
+
+在 `/<installation_directory>/docker-compose.yml` 中, 已經預先放了 nginx proxy, 所有跟 ngix 相關的設定會放在 `/<installation_directory>/auth/` 下
