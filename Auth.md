@@ -11,7 +11,7 @@ nginx 的設定檔放在 `/<installation_directory>/auth/nginx.conf`
 依照下列步驟調整 `nginx.conf` 開啟 Basic Auth 
 
 1. 將 `auth_basic` 及 `auth_basic_user_file` 註解移除
-1. 建立 user, password, 在 ｀/<installation_directory>｀ 下執行:
+1. 建立 user, password, 在 `/<installation_directory>` 下執行:
 
 	```sh
 	$ docker run --rm --entrypoint htpasswd hub.softleader.com.tw/captain-kube \
