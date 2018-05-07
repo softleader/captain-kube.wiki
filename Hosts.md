@@ -1,6 +1,10 @@
+## Prerequisites
+
+- 完成 [Installation](https://github.com/softleader/captain-kube/wiki/Installation) 章節
+
 ## Standard environment
 
-一個標準的 Hosts 檔案結構如下:
+`/<installation_directory>/hosts` 中定義了 Inventory 的資訊, 一個標準的 Hosts 檔案結構如下:
 
 ```
 [staging]
