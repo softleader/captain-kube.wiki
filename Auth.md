@@ -4,7 +4,7 @@
 
 ## Nginx
 
-在 `/<installation_directory>/docker-compose.yml` 中預設放了 nginx server, 可以調整 `/<installation_directory>/auth/nginx.conf` 來設定 nginx 的服務行為
+nginx 的設定檔放在 `/<installation_directory>/auth/nginx.conf`
 
 ### Basic Auth
 
