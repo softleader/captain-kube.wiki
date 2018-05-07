@@ -20,6 +20,10 @@ nginx 的設定檔放在 `/<installation_directory>/auth/nginx.conf`
 
 	> Note: 如果密碼不想加密, 則不要下 `-B` 參數
 
+#### 介接客戶其他的認證服務
+
+如果不想使用 Basic Auth, 而要介接客戶的 LDAP/AD 等其他內部 SSO 服務, 則一律從 Nginx 上著手調整整合
+
 ### SSL
 
 依照下列步驟調整 `nginx.conf` 來開啟 SSL
