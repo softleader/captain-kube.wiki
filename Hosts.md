@@ -19,10 +19,10 @@
 [production:vars]
 <PROD_參數>
 
-[registry]
+[porter]
 3.3.3.3
 
-[registry:vars]
+[porter:vars]
 <PROD_參數>
 ```
 
