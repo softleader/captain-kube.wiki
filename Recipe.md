@@ -1,12 +1,12 @@
 ![](https://github.com/softleader/captain-kube/blob/master/docs/recipe.svg)
 
-此客戶一共提供了 3 台機器, 1 台作為 UAT (以下簡稱 UAT), 2 台作為 Production (以下簡稱 Prod), 3 台機器上各自安裝/扮演了:
+此客戶一共提供了 3 台機器, 1 台作為 UAT, 2 台作為 Production, 此 3 台機器上各自安裝/扮演了:
 
 - UAT:
 	- Captain-Kube Main Node
 	- Captain-Kube Staging Node
 	- Captain-Kube Porter Node
-- Prod:
+- Production:
 	- Captain-Kube Production Node
 	- Kubernetes Master Node
 	- Client Private Registry
