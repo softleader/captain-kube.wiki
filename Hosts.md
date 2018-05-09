@@ -26,6 +26,8 @@
 <PROD_參數>
 ```
 
+> 各 hosts 名稱意義請參考 [Architecture](https://github.com/softleader/captain-kube/wiki#architecture)
+
 ## IP Address
 
 `1.1.1.1` 及 `2.2.2.2` 及 `3.3.3.3` 要置換成客戶 Registry 及 Staging/Production 的 Kubernetes Master 的 IP 位置
