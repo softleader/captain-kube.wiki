@@ -23,4 +23,4 @@ Production 是正式環境, 必須已經安裝好 Kubernetes (IBM Cloud Private 
 
 ## Next
 
-各種 node 不需一定要在 **獨立** 的實體/虛擬機上, 你可以參考 [Recipe章節] 了解實際上可以如何配置 Captain Kube
+各種 node 不需一定要在 **獨立** 的實體/虛擬機上, 你可以參考 [Recipe章節](https://github.com/softleader/captain-kube/wiki/Recipe) 了解實際上可以如何配置 Captain Kube
