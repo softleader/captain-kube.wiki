@@ -14,7 +14,7 @@
 
 在 Captain-Kube 環境中一共有 3 種 node, Captain-Kube 會透過 ssh 登入各個 node (建議以 root 來 access), 並透過 python 2.6+ 上來控制該 node
 
-> 3 種 node 不需一定要在 **獨立** 的實體/虛擬機上, 建議延伸閱讀 [Recipe](https://github.com/softleader/captain-kube/wiki/Recipe) 參考實際上如何來配置 node
+> 各種 node 不需一定要在 **獨立** 的實體/虛擬機上, 建議延伸閱讀 [Recipe](https://github.com/softleader/captain-kube/wiki/Recipe) 參考實際上如何來配置 node
 
 ### Porter
 
