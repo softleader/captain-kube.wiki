@@ -23,8 +23,6 @@
 1. Staging Node 將 Chart 部署到 Kubernetes 上
 1. Operator 到 Kubernetes 執行過版
 
-說明 TBD
-
 ## Production Flow
 
 ![](https://github.com/softleader/captain-kube/blob/master/docs/recipe-production.svg)
