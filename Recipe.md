@@ -17,6 +17,12 @@
 
 ![](https://github.com/softleader/captain-kube/blob/master/docs/recipe-staging.svg)
 
+1. Operator 將要過版的 Chart 上傳到 Captain Kube
+1. Porter Node 連至 SoftLeader Docker Registry 將所有相關的 images 都抓回來
+1. Porter Node 將 images 整理後, 推到 Registry 上
+1. Staging Node 將 Chart 部署到 Kubernetes 上
+1. Operator 到 Kubernetes 執行過版
+
 說明 TBD
 
 ## Production Flow
