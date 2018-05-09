@@ -27,4 +27,4 @@ Porter 負責從 SoftLeader Docker Registry 取得部署相關的 images, 並 de
 
 ## Next
 
-各種 node 不需一定要在 **獨立** 的實體/虛擬機上, 你可以參考 [Recipe](https://github.com/softleader/captain-kube/wiki/Recipe) 了解實際上可以如何配置
+各個 node 不需一定要在 **獨立** 的實體/虛擬機上, 你可以參考 [Recipe](https://github.com/softleader/captain-kube/wiki/Recipe) 了解實際上可以如何配置
