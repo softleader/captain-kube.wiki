@@ -21,7 +21,6 @@
 
 1. Operator 將要過版的 Chart 上傳到 Captain Kube
 1. Porter Node 連至 SoftLeader Docker Registry 將所有相關的 images 都抓回來
-1. Porter Node 將 images 整理後, 推到 Registry 上
 1. Staging Node 將 Chart 部署到 UAT 的 Kubernetes 上
 1. Operator 到 UAT Kubernetes 執行過版
 
@@ -30,6 +29,7 @@
 ![](https://github.com/softleader/captain-kube/blob/master/docs/recipe-production.svg)
 
 1. Operator 將已在 UAT 測過的 Chart 重新上傳到 Captain Kube
+1. Porter Node 將相關的 images 整理後, 推到 Registry 上
 1. Production Node 將 Chart 部署到 Production 的 Kubernetes 上
 1. Operator 到 Production Kubernetes 執行過版
 
