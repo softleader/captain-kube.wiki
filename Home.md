@@ -12,16 +12,16 @@
 
 ## Architecture
 
-在 Captain-Kube 環境中, 一共有 3 種 Node, Captain-Kube 會透過 ssh 登入各個 node, 並透過 python 2.6+ 上來控制 node
+在 Captain-Kube 環境中, 一共有 3 種 Node, Captain-Kube 會透過 ssh 登入各個 node, 並透過 python 2.6+ 上來控制該 node
 
 > 建議以 root 來 access
 
 ### Porter Node
 
-Porter Node 負責從 SoftLeader Docker Registry 取得部署相關的 images, 並 delegate 到客戶端的 Registry 提供客戶環境使用, 因此在 Porter Node 上必須可以連線 `hub.softleader.com.tw:443`, 並且有安裝好 docker
+Porter Node 負責從 SoftLeader Docker Registry 取得部署相關的 images, 並 delegate 到客戶端的 Registry 提供客戶環境使用, 因此在 Porter Node 上必須可以連線 `hub.softleader.com.tw:443`, 並且以安裝好 docker
 
 ### Staging Node
 
-Staging 為正視環境前的可視為 UAT, SIT 環境
+Staging Node 是 1~n 個在正式環境之前的測試環境, 可包含 UAT, SIT 等定義, 在 Staging Node 上必須已經安裝好 Kubernetes ( or IBM Cloud Private / Red Hat OpenShift)
 
 ### Production Node
