@@ -8,8 +8,8 @@
 	- Captain-Kube Porter Node
 - Production [Master Node]:
 	- Captain-Kube Production Node
-	- Kubernetes
 	- Client Docker Registry
+	- Kubernetes
 - Production [Worker Node]:
 	- Kubernetes
 
