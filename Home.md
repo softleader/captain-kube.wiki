@@ -12,9 +12,7 @@
 
 ## Architecture
 
-在 Captain-Kube 環境中, 一共有 3 種 Node, Captain-Kube 會透過 ssh 登入各個 node, 並透過 python 2.6+ 上來控制該 node
-
-> 建議以 root 來 access
+在 Captain-Kube 環境中, 一共有 3 種 Node, Captain-Kube 會透過 ssh 登入各個 node (建議以 root 來 access), 並透過 python 2.6+ 上來控制該 node
 
 ### Porter Node
 
@@ -26,6 +24,4 @@ Staging Node 是 1~n 個在正式環境之前的測試環境, 可包含 UAT, SIT
 
 ### Production Node
 
-Production Node 是正式環境, 必須已經安裝好 Kubernetes ( or IBM Cloud Private / Red Hat OpenShift)
-
-> 若正式環境中 Kubernetes 是 Cluster Mode, 則只需要提供 Master Node 給 Captain-Kube 控制即可
+Production Node 是正式環境, 必須已經安裝好 Kubernetes ( or IBM Cloud Private / Red Hat OpenShift), 若正式環境中 Kubernetes 是 Cluster Mode, 則只需要提供 Master Node 給 Captain-Kube 控制即可
