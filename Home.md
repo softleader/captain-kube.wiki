@@ -20,8 +20,8 @@ Porter 負責從 SoftLeader Docker Registry 取得部署相關的 images, 並 de
 
 ### Staging
 
-Staging 是 1~n 個在正式環境之前的測試環境, 可包含 UAT, SIT 等定義, 在 Staging 上必須已經安裝好 Kubernetes ( or IBM Cloud Private / Red Hat OpenShift)
+Staging 是 1~n 個在正式環境之前的測試環境, 可包含 UAT, SIT 等定義, 在每個 Staging 上都必須已經安裝好各自的 Kubernetes (or IBM Cloud Private or Red Hat OpenShift)
 
 ### Production
 
-Production 是正式環境, 必須已經安裝好 Kubernetes ( or IBM Cloud Private / Red Hat OpenShift), 若正式環境中 Kubernetes 是 Cluster Mode, 則只需要提供 Master Node 給 Captain-Kube 控制即可
+Production 是正式環境, 必須已經安裝好 Kubernetes (IBM Cloud Private or Red Hat OpenShift), 若正式環境中 Kubernetes 是 Cluster Mode, 則只需要提供 Master Node 給 Captain-Kube 控制即可
