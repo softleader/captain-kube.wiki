@@ -16,7 +16,7 @@
 
 ### Porter
 
-Porter 負責從 SoftLeader Docker Registry 取得部署相關的 images, 並 delegate 到客戶端的 Registry 提供客戶環境使用, 因此在 Porter 上必須可以連線 `hub.softleader.com.tw:443`, 並且以安裝好 docker
+Porter 負責從 SoftLeader Docker Registry 取得部署相關的 images, 並 delegate 到客戶端的 Registry 提供客戶環境使用, 因此在 Porter 上必須安裝好 docker, 並且可以連線 `hub.softleader.com.tw:443`
 
 ### Staging
 
