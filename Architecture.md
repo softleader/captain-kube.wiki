@@ -11,7 +11,7 @@
 
 ### Main
 
-Main 上會安裝著 Captain Kube 程式, 因此必須安裝好 docker
+Main 上會安裝著 Captain Kube 程式, Captain Kube 是跑在 docker 上的, 因此必須安裝好 docker
 
 ### Staging
 
