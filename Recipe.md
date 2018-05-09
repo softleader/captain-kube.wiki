@@ -13,13 +13,13 @@
 
 > 由於 UAT 本身扮演了 Porter Node, 因此 UAT 必須要可以連結 `hub.softleader.com.tw:443`
 
-### Staging Flow
+## Staging Flow
 
 ![](https://github.com/softleader/captain-kube/blob/master/docs/recipe-staging.svg)
 
 說明 TBD
 
-### Production Flow
+## Production Flow
 
 ![](https://github.com/softleader/captain-kube/blob/master/docs/recipe-production.svg)
 
