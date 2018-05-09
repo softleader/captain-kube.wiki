@@ -20,3 +20,7 @@ Staging 是 1~n 個在正式環境之前的測試環境, 可包含 UAT, SIT 等�
 ### Production
 
 Production 是正式環境, 必須已經安裝好 Kubernetes (IBM Cloud Private or Red Hat OpenShift), 若正式環境中 Kubernetes 是 Cluster Mode, 則 Captain-Kube 需要控制的是 Master Node
+
+## Next
+
+各種 node 不需一定要在 **獨立** 的實體/虛擬機上, 你可以參考 [Recipe章節] 了解實際上可以如何配置 Captain Kube
