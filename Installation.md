@@ -1,3 +1,9 @@
+## Prerequisites
+
+- 已安裝 Docker
+
+## Install
+
 1. 下載 Captain Kube image.
 
 	```sh
