@@ -23,7 +23,7 @@
 3.3.3.3
 
 [porter:vars]
-<PROD_參數>
+<PORTER_參數>
 ```
 
 > 各 hosts 名稱意義請參考 [Architecture](https://github.com/softleader/captain-kube/wiki#architecture)
