@@ -21,6 +21,10 @@ Staging 是 1~n 個在正式環境之前的測試環境 (每個環境應都是 M
 
 Production 是正式環境, 通常是包含 1 個 Master 跟 n 個 Worker, 這些 Node 都必須已經安裝好 Kubernetes (IBM Cloud Private or Red Hat OpenShift)
 
+### Porter
+
+Porter 負責整理 Images
+
 ## Labels
 
 當 Node 被標上不同的標籤 (Label) 時, 在往後流程中就會有不同的行為:
@@ -28,10 +32,6 @@ Production 是正式環境, 通常是包含 1 個 Master 跟 n 個 Worker, 這�
 ### master
 
 該 Node 才會執行 Chart 的匯入
-
-### porter
-
-該 Node 才會執行 Images 的整理 (Retag 等)
 
 ## Next
 
