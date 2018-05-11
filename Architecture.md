@@ -25,11 +25,11 @@ Production 是正式環境, 通常是包含 1 個 Master 跟 n 個 Worker, 這�
 
 當 Node 被標上不同的標籤 (Label) 時, 在往後流程中就會有不同的行為:
 
-### Master
+### master
 
 該 Node 才會執行 Chart 的匯入
 
-### Porter
+### porter
 
 該 Node 才會執行 Images 的整理 (Retag 等)
 
