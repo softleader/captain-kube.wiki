@@ -44,9 +44,9 @@
 - `icp_account` - 登入 ICP 帳號, 可以下 `$ bx pr login` 查詢, 如下述範例 `ICP Account` 即為 ICP 帳號:
 
 	```sh
-	$ bx pr login
+	$ bx pr login -a https://192.168.1.93:8443
 	API endpoint: https://192.168.1.93:8443
-	
+
 	Username> admin
 	
 	Password>
