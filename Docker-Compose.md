@@ -1,4 +1,4 @@
-> 若客戶端有網路, 請直接參考 [官方文件](https://docs.docker.com/compose/install/) 安裝最新版本 Docker Compose
+> 若客戶端有網路, 請直接參考 [官方文件](https://docs.docker.com/compose/install/#install-compose) 安裝最新版本 Docker Compose
 
 1. Copy Docker Compose:
 
