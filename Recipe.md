@@ -4,16 +4,16 @@
 
 - UAT:
 	- Captain-Kube Main Node
-	- Captain-Kube Staging Node
-	- Captain-Kube Porter Node
+	- Captain-Kube Staging Node with labels: master, porter
 - Production Master:
-	- Captain-Kube Production Node
+	- Captain-Kube Production Node with labels: master
 	- Client Docker Registry
 	- Kubernetes
 - Production Worker:
+	- Captain-Kube Production Node with no label
 	- Kubernetes
 
-> 由於 UAT 本身扮演了 Porter Node, 因此 UAT 必須要可以連結 `hub.softleader.com.tw:443`
+> 由於 UAT 本身也是 porter, 因此 UAT 必須要可以連結 `hub.softleader.com.tw:443`
 
 ## Staging Flow
 
