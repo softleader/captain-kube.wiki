@@ -21,9 +21,17 @@ Staging 是 1~n 個在正式環境之前的測試環境, 可包含 UAT, SIT 等�
 
 Production 是正式環境, 必須已經安裝好 Kubernetes (IBM Cloud Private or Red Hat OpenShift), 若正式環境中 Kubernetes 是 Cluster Mode, 則 Captain-Kube 需要控制的是 Master Node
 
+## Labels
+
+當 Node 被標上不同的標籤 (Label) 時, 在往後流程中就會有不同的行為:
+
+### Master
+
+該 Node 才會執行 Chart 的匯入
+
 ### Porter
 
-Porter 負責從 SoftLeader Docker Registry 取得部署相關的 images, 並 delegate 到客戶端的 Registry 提供客戶環境使用, 因此在 Porter 上必須安裝好 docker, 並且可以連線 `hub.softleader.com.tw:443`
+該 Node 才會執行 Images 的整理 (Retag 等)
 
 ## Next
 
