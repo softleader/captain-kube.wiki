@@ -15,11 +15,11 @@ Main 上會安裝著 Captain Kube 程式, Captain Kube 是跑在 docker 上的, 
 
 ### Staging
 
-Staging 是 1~n 個在正式環境之前的測試環境, 可包含 UAT, SIT 等定義, 在每個 Staging 上都必須已經安裝好各自的 Kubernetes (or IBM Cloud Private or Red Hat OpenShift)
+Staging 是 1~n 個在正式環境之前的測試環境 (每個環境應都是 Master), 可包含 UAT, SIT 等定義, 在每個 Staging 上都必須已經安裝好各自的 Kubernetes (or IBM Cloud Private or Red Hat OpenShift)
 
 ### Production
 
-Production 是正式環境, 必須已經安裝好 Kubernetes (IBM Cloud Private or Red Hat OpenShift), 若正式環境中 Kubernetes 是 Cluster Mode, 則 Captain-Kube 需要控制的是 Master Node
+Production 是正式環境, 通常是包含 1 個 Master 跟 n 個 Worker, 這些 Node 都必須已經安裝好 Kubernetes (IBM Cloud Private or Red Hat OpenShift)
 
 ## Labels
 
