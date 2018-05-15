@@ -44,17 +44,18 @@
 ![](https://github.com/softleader/captain-kube/blob/master/docs/recipe-single-staging.svg)
 
 1. Operator 將要過版的 Chart 上傳到 Captain Kube
-1. Porter Node 連至 SoftLeader Docker Registry 準備所有部署 images
-1. Staging Node 將 Chart 部署到 UAT 的 Kubernetes 上
-1. Operator 到 UAT Kubernetes 執行同步後過版
+1. Porter Node 連至 SoftLeader Docker Registry 準備所有部署 images 後, 推到 Registry S 上
+1. All Staging Node 將 images 從 Registry S 同步到本機端
+1. Master Staging Node 將 Chart 部署到 UAT 的 Kubernetes 上
+1. Operator 到 SIT 或 UAT 的 Kubernetes 執行同步後過版
 
 ## Production Flow
 
 ![](https://github.com/softleader/captain-kube/blob/master/docs/recipe-single-production.svg)
 
 1. Operator 將已在 UAT 測過的 Chart 重新上傳到 Captain Kube
-1. Porter Node 將相關的 images 整理後, 推到 Registry 上
-1. All Production Node 將 images 從 Registry 同步到本機端
+1. Porter Node 將相關的 images 整理後, 推到 Registry P 上
+1. All Production Node 將 images 從 Registry P 同步到本機端
 1. Master Production Node 將 Chart 部署到 Production 的 Kubernetes 上
 1. Operator 到 Production Kubernetes 執行過版
 
