@@ -62,4 +62,4 @@
 
 ## Next
 
-請繼續參考 [Multi Staging Mode](https://github.com/softleader/captain-kube/wiki/Recipes:-Multi-Staging-Mode) 或開始[安裝](https://github.com/softleader/captain-kube/wiki/Installation)了
+請繼續參考 [Recipes: Multi Staging Mode](https://github.com/softleader/captain-kube/wiki/Recipes:-Multi-Staging-Mode) 或開始[安裝](https://github.com/softleader/captain-kube/wiki/Installation)了
