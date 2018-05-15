@@ -8,11 +8,9 @@
 	- Captain-Kube Porter Node
 - Production Master:
 	- Captain-Kube Production Node with labels: master
-	- Client Docker Registry
-	- Kubernetes
+	- Docker Registry
 - Production Worker x N:
 	- Captain-Kube Production Node
-	- Kubernetes
 
 > 由於 UAT 本身也是 porter, 因此 UAT 必須要可以連結 `hub.softleader.com.tw:443`
 
