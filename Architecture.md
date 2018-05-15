@@ -35,4 +35,4 @@ Porter 負責整理 Images
 
 ## Next
 
-各個 node 不需一定要在 **獨立** 的實體/虛擬機上, 你可以參考 [Recipe](https://github.com/softleader/captain-kube/wiki/Recipe) 了解實際上可以如何配置
+各個 node 不需一定要在 **獨立** 的實體/虛擬機上, 你可以參考 [Recipes](https://github.com/softleader/captain-kube/wiki/Recipes) 了解實際上可以如何配置
