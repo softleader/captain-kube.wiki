@@ -1,5 +1,3 @@
-## Single Staging Mode
-
 客戶如果 Staging 環境只有 **一台** 主機, 則 Porter 勢必就是該台機器, 因此配置會如下
 
 ![](https://github.com/softleader/captain-kube/blob/master/docs/recipe-single.svg)
@@ -18,7 +16,7 @@
 
 > 由於 UAT 本身也是 porter, 因此 UAT 必須要可以連結 `hub.softleader.com.tw:443`
 
-### hosts
+## hosts
 
 在這個模式下, [hosts](https://github.com/softleader/captain-kube/wiki/Hosts) 檔案配置大概會如下:
 
@@ -43,7 +41,7 @@
 ...
 ```
 
-### Staging Flow
+## Staging Flow
 
 ![](https://github.com/softleader/captain-kube/blob/master/docs/recipe-single-staging.svg)
 
@@ -52,7 +50,7 @@
 1. Staging Node 將 Chart 部署到 UAT 的 Kubernetes 上
 1. Operator 到 UAT Kubernetes 執行同步後過版
 
-### Production Flow
+## Production Flow
 
 ![](https://github.com/softleader/captain-kube/blob/master/docs/recipe-single-production.svg)
 
@@ -64,4 +62,4 @@
 
 ## Next
 
-你不一定要 follow 這個 recipe, 而是應該更去思考及規劃如何滿足客戶端的環境, 流程及限制, 更重要的是現在你可以開始[安裝](https://github.com/softleader/captain-kube/wiki/Installation)了
+請繼續參考 [Multi Staging Mode](https://github.com/softleader/captain-kube/wiki/Recipes:-Multi-Staging-Mode) 或開始[安裝](https://github.com/softleader/captain-kube/wiki/Installation)了
