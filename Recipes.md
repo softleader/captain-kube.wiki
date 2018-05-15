@@ -1,4 +1,4 @@
-## Single Staging
+## Single Staging Mode
 
 客戶如果 Staging 環境只有 **一台** 主機, 則 Porter 勢必就是該台機器, 因此配置會如下
 
@@ -17,6 +17,31 @@
 	- Kubernetes
 
 > 由於 UAT 本身也是 porter, 因此 UAT 必須要可以連結 `hub.softleader.com.tw:443`
+
+### hosts
+
+在這個模式下, [hosts](https://github.com/softleader/captain-kube/wiki/Hosts)檔案配置大概會如下:
+
+```
+[staging]
+1.1.1.1 labels=master
+
+[staging:vars]
+...
+
+[production]
+2.2.2.2 labels=master
+2.2.2.3
+
+[production:vars]
+..
+
+[porter]
+1.1.1.1 
+
+[porter:vars]
+...
+```
 
 ### Staging Flow
 
