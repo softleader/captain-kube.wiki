@@ -53,7 +53,7 @@
 1. Operator 將要過版的 Chart 上傳到 Captain Kube
 1. Porter Node 連至 SoftLeader Docker Registry 準備所有部署 images 後, 推到 Registry S 上
 1. All Staging Node 將 images 從 Registry S 同步到本機端
-1. Master Staging Node 將 Chart 部署到 UAT 的 Kubernetes 上
+1. Master Staging Node 將 Chart 部署到 SIT 或 UAT 的 Kubernetes 上
 1. Operator 到 SIT 或 UAT 的 Kubernetes 執行同步後過版
 
 ## Production Flow
