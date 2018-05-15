@@ -1,6 +1,8 @@
-![](https://github.com/softleader/captain-kube/blob/master/docs/recipe.svg)
+## Single Staging
 
-此客戶一共提供了 3 台機器, 1 台作為 UAT, 2 台作為 Production, 此 3 台機器上各自安裝/扮演了:
+客戶如果 Staging 環境只有 **一台** 主機, 則 Porter 勢必就是該台機器, 因此配置會如下
+
+![](https://github.com/softleader/captain-kube/blob/master/docs/recipe.svg)
 
 - UAT:
 	- Captain-Kube Main Node
@@ -10,7 +12,7 @@
 	- Captain-Kube Production Node with labels: master
 	- Client Docker Registry
 	- Kubernetes
-- Production Worker:
+- Production Worker x N:
 	- Captain-Kube Production Node
 	- Kubernetes
 
