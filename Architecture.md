@@ -9,29 +9,16 @@
 
 在 Captain-Kube 環境中一共有多種 node, Captain-Kube 會透過 ssh 登入各個 node (建議以 root 來 access), 並透過 python 2.6+ 上來控制該 node
 
-### Main
-
-Main 上會安裝著 Captain Kube 程式, Captain Kube 是跑在 docker 上的, 因此必須安裝好 docker
-
-### Staging
-
-Staging 是 1~n 個在正式環境之前的測試環境 (每個環境都會有一個 Master), 可包含 UAT, SIT 等定義, 在每個 Staging 上都必須已經安裝好各自的 Kubernetes (or IBM Cloud Private or Red Hat OpenShift)
-
-### Production
-
-Production 是正式環境, 通常是包含 1 個 Master 跟 n 個 Worker, 這些 Node 都必須已經安裝好 Kubernetes (IBM Cloud Private or Red Hat OpenShift)
-
-### Porter
-
-Porter 負責整理 Images
+- `Main` - 該 node 會安裝著 Captain Kube 程式, Captain Kube 是跑在 docker 上的, 因此必須安裝好 docker
+- `Staging` - 1~n 個在正式環境之前的測試環境 (每個環境都會有一個 Master), 可包含 UAT, SIT 等定義, 在每個 Staging 上都必須已經安裝好各自的 Kubernetes (or IBM Cloud Private or Red Hat OpenShift)
+- `Production` - 正式環境, 通常是包含 1 個 Master 跟 n 個 Worker, 這些 Node 都必須已經安裝好 Kubernetes (IBM Cloud Private or Red Hat OpenShift)
+- `Porter` - 負責整理 Images
 
 ## Labels
 
 當 Node 被標上不同的標籤 (Label) 時, 在往後流程中就會有不同的行為:
 
-### master
-
-該 Node 才會執行 Chart 的匯入
+- `Master` - 該 Node 才會執行 Chart 的匯入
 
 ## Next
 
