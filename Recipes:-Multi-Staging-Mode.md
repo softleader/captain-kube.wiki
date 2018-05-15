@@ -1,18 +1,21 @@
-當客戶 Staging 環境只超過 **一台以上** 的主機時, 配置大概會是如下:
+當 Staging 環境只超過 **一台以上** 的主機時, 配置大概會是如下:
 
 ![](https://github.com/softleader/captain-kube/blob/master/docs/recipe-multi.svg)
 
-- UAT:
+- SIT:
 	- Captain-Kube Main Node
 	- Captain-Kube Staging Node with labels: master
 	- Captain-Kube Porter Node
+- UAT Master:
+	- Captain-Kube Staging Node with labels: master
+	- Docker Registry P
+- UAT Worker:
+	- Captain-Kube Staging Node
 - Production Master:
 	- Captain-Kube Production Node with labels: master
-	- Client Docker Registry
-	- Kubernetes
+	- Docker Registry P
 - Production Worker x N:
 	- Captain-Kube Production Node
-	- Kubernetes
 
 > 由於 SIT 本身也是 porter, 因此 SIT 必須要可以連結 `hub.softleader.com.tw:443`
 
