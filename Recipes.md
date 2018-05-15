@@ -20,7 +20,7 @@
 
 ### hosts
 
-在這個模式下, [hosts](https://github.com/softleader/captain-kube/wiki/Hosts)檔案配置大概會如下:
+在這個模式下, [hosts](https://github.com/softleader/captain-kube/wiki/Hosts) 檔案配置大概會如下:
 
 ```
 [staging]
