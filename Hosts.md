@@ -8,13 +8,18 @@
 
 ```
 [staging]
-1.1.1.1
+1.1.1.1 labels=master
+1.1.2.1 labels=master
+..
+1.1.2.9
 
 [staging:vars]
 <UAT_參數>
 
 [production]
-2.2.2.2
+2.2.2.2 labels=master
+..
+2.2.2.9
 
 [production:vars]
 <PROD_參數>
