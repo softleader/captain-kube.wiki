@@ -18,7 +18,7 @@
 
 > 由於 UAT 本身也是 porter, 因此 UAT 必須要可以連結 `hub.softleader.com.tw:443`
 
-## Staging Flow
+### Staging Flow
 
 ![](https://github.com/softleader/captain-kube/blob/master/docs/recipe-single-staging.svg)
 
@@ -27,7 +27,7 @@
 1. Staging Node 將 Chart 部署到 UAT 的 Kubernetes 上
 1. Operator 到 UAT Kubernetes 執行同步後過版
 
-## Production Flow
+### Production Flow
 
 ![](https://github.com/softleader/captain-kube/blob/master/docs/recipe-single-production.svg)
 
