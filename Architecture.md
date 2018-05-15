@@ -15,7 +15,7 @@ Main 上會安裝著 Captain Kube 程式, Captain Kube 是跑在 docker 上的, 
 
 ### Staging
 
-Staging 是 1~n 個在正式環境之前的測試環境 (每個環境應都是 Master), 可包含 UAT, SIT 等定義, 在每個 Staging 上都必須已經安裝好各自的 Kubernetes (or IBM Cloud Private or Red Hat OpenShift)
+Staging 是 1~n 個在正式環境之前的測試環境 (每個環境都會有一個 Master), 可包含 UAT, SIT 等定義, 在每個 Staging 上都必須已經安裝好各自的 Kubernetes (or IBM Cloud Private or Red Hat OpenShift)
 
 ### Production
 
