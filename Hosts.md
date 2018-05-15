@@ -35,7 +35,7 @@
 
 ## IP Address
 
-`1.1.1.1` 及 `2.2.2.2` 及 `3.3.3.3` 要置換成客戶 Registry 及 Staging/Production 的 Kubernetes Master 的 IP 位置
+`1.1.x.x` 及 `2.2.x.x` 及 `3.3.x.x` 要置換成客戶 Registry 及 Staging/Production 的 Kubernetes Master 的 IP 位置
 
 ## Vars
 
