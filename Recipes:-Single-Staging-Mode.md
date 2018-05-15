@@ -1,4 +1,4 @@
-客戶如果 Staging 環境只有 **一台** 主機, 則 Porter 勢必就是該台機器, 因此配置會如下
+當 Staging 環境只有 **一台** 主機, 則 Porter 勢必就是該台機器, 因此配置會如下
 
 ![](https://github.com/softleader/captain-kube/blob/master/docs/recipe-single.svg)
 
