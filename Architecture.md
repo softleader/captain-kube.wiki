@@ -18,7 +18,7 @@
 
 當 Node 被標上不同的標籤 (Label) 時, 在往後流程中就會有不同的行為:
 
-- `Master` - 該 Node 才會執行 Chart 的匯入
+- `master` - 該 Node 才會執行 Chart 的匯入
 
 ## Next
 
