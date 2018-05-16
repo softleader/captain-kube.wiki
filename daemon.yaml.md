@@ -14,7 +14,12 @@ $ cd <installation_directory> && docker-compose restart
 defaultValue:
   inventory: hosts
   tags:
-  ...
+  - icp
+  namespace: default 
+  version: 
+  verbose: false
+  sourceRegistry: hub.softleader.com.tw
+  registry:
 ```
 
 
