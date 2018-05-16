@@ -8,9 +8,20 @@ $ cd <installation_directory> && docker-compose restart
 
 - 完成 [Installation](https://github.com/softleader/captain-kube/wiki/Installation) 章節
 
-## Default Value
+## Structure
 
-`.defulatValue` 中列出客戶的環境設定, 以方便頁面操作使用, 以下列出 **建議** 依照客戶調整的參數:
+```yaml
+defaultValue:
+  inventory: hosts
+  tags:
+  ...
+```
 
-- `namespace` - 客戶端部署在 K8s 上的 namespace, 如: gardenia
-- `registry` - 客戶的 Private Registry 的 hostname
+
+### defaultValue
+
+`defaultValue` 下列出客戶的環境設定, 以方便頁面操作使用, 以下列出 **建議** 依照客戶調整的參數:
+
+- `tags` - 至少在 `helm`, `icp` 中選擇一個
+- `namespace` - 如果使用 `helm`, 則部署到 K8s 上時需要填入的 namespace, 如: default
+- `registry` - 客戶的 Private Registry 的 hostname, 方便勾選 retag 使用
