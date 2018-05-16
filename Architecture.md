@@ -22,4 +22,4 @@
 
 ## Next
 
-各個 node 不需一定要在 **獨立** 的實體/虛擬機上, 你可以參考 [Recipes: Single-Staging-Mode](https://github.com/softleader/captain-kube/wiki/Recipes:-Single-Staging-Mode) 了解實際上可以如何配置
+各個 node 不需一定要在 **獨立** 的實體/虛擬機上, 你可以參考 [Recipe: Single-Staging-Mode](https://github.com/softleader/captain-kube/wiki/Recipe:-Single-Staging-Mode) 了解實際上可以如何配置
