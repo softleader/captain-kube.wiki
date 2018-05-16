@@ -28,5 +28,5 @@ defaultValue:
 `defaultValue` 定義了頁面呈現時的預設值，簡化及加快頁面操作, 以下列出 **建議** 依照客戶調整的參數:
 
 - `tags` - 至少在 `helm`, `icp` 中選擇一個
-- `namespace` - 如果使用 `helm`, 則部署到 K8s 上時需要填入的 namespace, 如: default
+- `namespace` - 如果 tags 使用 `helm`, 則部署到 K8s 上時需要填入的 namespace, 如: default, tags 選 `icp` 則不須填寫
 - `registry` - 客戶的 Private Registry 的 hostname, 方便勾選 retag 使用
