@@ -32,5 +32,5 @@ defaultValue:
 	- `icp` \*
 	- `pull`
 	- `retag`
-- `namespace` - 如果 tags 使用 `helm`, 則部署到 K8s 上時需要填入的 namespace, 如: default, tags 選 `icp` 則不須填寫
+- `namespace` - 如果 tags 使用 `helm`, 則部署到 K8s 上時需要填入的 namespace, 如: `default`, tags 選 `icp` 則不須填寫
 - `registry` - 客戶的 Private Registry 的 hostname, 方便勾選 retag 使用
