@@ -27,9 +27,9 @@ defaultValue:
 
 `defaultValue` 定義了頁面呈現時的預設值，簡化及加快頁面操作, 以下列出 **建議** 依照客戶調整的參數:
 
-- `tags` - 以下列出支援的標籤, 注意: `helm` 及 `icp` 只能同時存在一個
-	- `helm`
-	- `icp` 
+- `tags` - 以下列出支援的標籤, 注意: 標注 `*` 的只能同時存在一個
+	- `helm` \*
+	- `icp` \*
 	- `pull`
 	- `retag`
 - `namespace` - 如果 tags 使用 `helm`, 則部署到 K8s 上時需要填入的 namespace, 如: default, tags 選 `icp` 則不須填寫
