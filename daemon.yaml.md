@@ -27,7 +27,7 @@ defaultValue:
 
 `defaultValue` 定義了頁面呈現時的預設值，簡化及加快頁面操作, 以下列出 **建議** 依照客戶調整的參數:
 
-- `tags` - 以下列出支援的標籤, 注意: `helm` 及 `icp` 只能選其中一個
+- `tags` - 以下列出支援的標籤, 注意: `helm` 及 `icp` 只能同時存在一個
 	- `helm`
 	- `icp` 
 	- `pull`
