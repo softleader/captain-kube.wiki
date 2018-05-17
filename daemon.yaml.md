@@ -18,7 +18,7 @@ defaultValue:
   namespace: default 
   version: 
   verbose: false
-  sourceRegistry: hub.softleader.com.tw
+  sourceRegistry: changeit
   registry:
 ```
 
