@@ -3,7 +3,7 @@
 
 ## Charts
 
-[Helm Charts](https://github.com/kubernetes/charts) 是 Google 釋出的一種 YAML 型態的描述文件, 定義了每一個 Kubernetes 上的 Packages 該如何的被執行
+[Helm Charts](https://helm.sh/) 是 Google 釋出的一種 YAML 型態的描述文件, 定義了每一個 Kubernetes 上的 Packages 該如何的被執行
 
 ## Nodes
 
