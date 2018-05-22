@@ -3,7 +3,7 @@
 1. Copy Docker Compose:
 
 	```sh
-	$ docker run -it --rm -v /usr/local/bin:/data hub.softleader.com.tw/captain-kube \
+	$ docker run -it --rm -v /usr/local/bin:/data softleader/captain-kube \
 		cp /docker-compose /data
 	```
 
