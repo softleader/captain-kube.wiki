@@ -7,6 +7,10 @@
 1. 下載 Captain Kube image.
 
 	```sh
+	$ docker pull softleader/captain-kube
+
+	# or 
+
 	$ docker pull hub.softleader.com.tw/captain-kube
 	```
 
@@ -19,7 +23,7 @@
 1. 在 `/<installation_directory>` 下產生 configuration files.
 
 	```sh
-	$ docker run -it --rm -v "$(pwd)":/data hub.softleader.com.tw/captain-kube \
+	$ docker run -it --rm -v "$(pwd)":/data softleader/captain-kube \
 		sh /initial.sh
 	```
 
