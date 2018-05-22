@@ -14,7 +14,7 @@
 	$ docker pull hub.softleader.com.tw/captain-kube
 	```
 
-	> 以下所以指令 `softleader/captain-kube` 均可用 `hub.softleader.com.tw/captain-kube` 取代
+	> 以下所以指令 `softleader/..` 均可用 `hub.softleader.com.tw/..` 取代
 
 1. 決定/建立 `<installation_directory>` 並 cd 到開目錄, 如 `/.captain-kube`
 
