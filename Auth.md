@@ -14,7 +14,7 @@ nginx 的設定檔放在 `/<installation_directory>/auth/nginx.conf`
 1. 建立 user, password, 在 `/<installation_directory>` 下執行:
 
 	```sh
-	$ docker run --rm --entrypoint htpasswd hub.softleader.com.tw/captain-kube \
+	$ docker run --rm --entrypoint htpasswd softleader/captain-kube \
 		-Bbn $user_changeit $password_changeit >> auth/nginx.htpasswd
 	```
 
