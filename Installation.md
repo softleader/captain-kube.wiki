@@ -16,10 +16,10 @@
 
 	> 以下所以指令 `softleader/..` 均可用 `hub.softleader.com.tw/..` 取代
 
-1. 決定/建立 `<installation_directory>` 並 cd 到開目錄, 如 `/.captain-kube`
+1. 決定 & 建立 `<installation_directory>` 並 cd 到開目錄, 如 `/.captain-kube`
 
 	```sh
-	$ mkdir /.captain-kube && cd /.captain-kube
+	$ mkdir -p /.captain-kube && cd /.captain-kube
 	```
 
 1. 在 `/<installation_directory>` 下產生 configuration files.
