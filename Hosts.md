@@ -41,8 +41,8 @@
 
 `<XXX_參數>` 中有許多中括號匡起的變數, 均要置換成客戶的環境配置:
 
-- `ansible_ssh_user` - ssh 到該 ip 的登入帳號, **建議以 root 登入**
-- `ansible_ssh_pass` - ssh 密碼
+- `ansible_ssh_user` - ssh 到該 ip 的登入帳號, **建議以 root 登入** (如果已交換過 key 則可不設定)
+- `ansible_ssh_pass` - ssh 密碼 (如果已交換過 key 則可不設定)
 - `kubectl_cluster_name` - 下 `$ kubectl config view` 查詢
 - `kubectl_user` - 下 `$ kubectl config view` 查詢
 - `kubectl_pass` - 下 `$ kubectl config view` 查詢
