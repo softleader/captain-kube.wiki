@@ -14,8 +14,11 @@ Captain 是 Captain-Kube 的中樞: 對外預設綁定 30051 port, 提供統一�
 
 ### Caplet
 
-Caplet 是跑在 Kubernetes Worker Node 上的 Daemon, 負責執行 Captain 所安排的命令, Caplet 會隨著 Kubernetes 增加減少 Worker 而自動的配合增加減少
+Caplet 是跑在 Kubernetes 的每台 Worker Node 上的 Daemon, 負責執行 Captain 所安排的命令, Caplet 的特性是會隨著 Worker Node 的增減而自動的配合增加減少
 
 ### Cap-Interfaces
 
-Cap-Interfaces 提供了不同方式去控制 Captain
+Cap-Interfaces 提供了使用者不同方式去呼叫 Captain 的 gRPC API: 
+
+- [CapCTL](https://github.com/softleader/captain-kube/wiki/capctl) - command line interface, 擁有完整的功能, 目標使用者為開發工程師
+- [CapUI](https://github.com/softleader/captain-kube/wiki/capui) - web interface, 僅擁有部分部署流程相關的功能, 目標使用者為客戶 IT
