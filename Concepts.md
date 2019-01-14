@@ -10,10 +10,12 @@ Captain-Kube 由 Captain, Caplet Cap-Interfaces 三元件組成
 
 ### Captain
 
-Captain 是 Captain-Kube 的中樞, 會主動的尋找所在的 Kubernetes 環境中所有的 Caplet Daemons, 負責控制及跟這些 Caplets 溝通, 同時 Captain 也預設綁定 30051 port 對外提供 gRPC API
+Captain 是 Captain-Kube 的中樞: 對外預設綁定 30051 port, 提供統一的 gRPC API; 對內會主動的辨識所在的 Kubernetes 環境中的 Caplet Daemons, 負責控制及跟這些 Caplets 溝通
 
 ### Caplet
 
-
+Caplet 是跑在 Kubernetes Worker Node 上的 Daemon, 負責執行 Captain 所安排的命令, Caplet 會隨著 Kubernetes 增加減少 Worker 而自動的配合增加減少
 
 ### Cap-Interfaces
+
+Cap-Interfaces 提供了不同方式去控制 Captain
