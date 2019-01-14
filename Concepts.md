@@ -14,5 +14,5 @@ Caplet 是跑在 Kubernetes 的每台 Worker Node 上的 Daemon, 負責執行 Ca
 
 Cap-Interfaces 提供了使用者不同方式去呼叫 Captain 的 gRPC API: 
 
-- [Capctl](https://github.com/softleader/captain-kube/wiki/capctl) - command line interface, 擁有完整的功能, 目標使用者為開發工程師
-- [CapUI](https://github.com/softleader/captain-kube/wiki/capui) - web interface, 僅擁有少部分部署相關的功能, 目標使用者為客戶 IT
+- [Capctl](https://github.com/softleader/captain-kube/wiki/Capctl) - command line interface, 擁有完整的功能, 目標使用者為開發工程師
+- [CapUI](https://github.com/softleader/captain-kube/wiki/CapUI) - web interface, 僅擁有少部分部署相關的功能, 目標使用者為客戶 IT
