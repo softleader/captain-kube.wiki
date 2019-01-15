@@ -30,4 +30,12 @@ Embedded CapUI 包含在 [Captain-Kube Chart](#captain-kube-chart) 中, install 
 
 ### Standalone
 
+Embedded CapUI 獨立於 Kubernetes 外, 是透過 Docker Compose 來啟動, 執行以下命令取得 `docker-compose.yml`
 
+```sh
+# 取得 docker image
+docker pull softleader/capui
+
+# 取得 docker-compose.yml 到當前的目錄
+docker run -v $(pwd):/data --entrypoint=sh softleader/capui -c "cp /docker-compose.yml /data"
+```
