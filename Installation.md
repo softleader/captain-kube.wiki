@@ -60,7 +60,7 @@ services:
 
 修改以下參數:
 
-- `--active-ctx` - 每次啟動時的 context
+- `--active-ctx` - 啟動時的初始 context
 - `CAPUI_CTX_named-a-context` - 取個名字覆蓋掉 `named-a-context` 這幾個字眼
 - `CAPUI_CTX_another-context` - 增加更多的 context
 - `- 8080:8080` - Binding 的 port, 如修改成 `18080:8080` 則會在 10080 port 上啟動 CapUI
