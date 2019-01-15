@@ -1,4 +1,4 @@
-> 放張圖, 類似 https://istio.io/docs/concepts/traffic-management/ServiceModel_Versions.svg
+![](https://github.com/softleader/captain-kube/blob/wiki/images/model.svg)
 
 Captain-Kube 由 Captain, Caplet Cap-Interfaces 三元件組成
 
