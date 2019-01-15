@@ -16,3 +16,14 @@ $ slctl p install github.com/softleader/captain-kube -fv
 
 ## CapUI
 
+CapUI 有兩種安裝方式: Embedded 及 Standalone
+
+### Embedded
+
+Embedded CapUI 包含在 [Captain-Kube Chart](#captain-kube-chart) 中, install chart 時修改以下設定即可啟動
+
+- `.Values.capui.enabled` 設定為 `true` 
+- `.Values.capui.context` 調整內容
+
+### Standalone
+
