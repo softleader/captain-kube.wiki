@@ -14,6 +14,8 @@ Chart 中包含了 Captain, Caplet 以及一個 embedded CapUI
 $ slctl p install github.com/softleader/captain-kube -fv
 ```
 
+閱讀 [Capctl](https://github.com/softleader/captain-kube/wiki/Capctl) 了解更詳細的使用情境
+
 ## CapUI
 
 CapUI 有兩種安裝方式: Embedded 及 Standalone
