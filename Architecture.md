@@ -16,3 +16,7 @@ Captain 是 Captain-Kube 的中樞: 對外預設 export 30051 port, 提供統一
 ### Caplet
 
 Caplet 是跑在 Kubernetes 的每台 Worker Node 上的 Daemon, 負責執行 Captain 所安排的命令, Caplet 的特性是會隨著 Worker Node 的增減而自動的配合增加或減少
+
+## Next
+
+你可以閱讀不同的配置方式: [Recipe: Single Cluster Mode](https://github.com/softleader/captain-kube/wiki/Recipe:-Single-Cluster-Mode) 及 [Recipe: Multi Cluster Mode](https://github.com/softleader/captain-kube/wiki/Recipe:-Multi-Cluster-Mode), 或直接開始[安裝](https://github.com/softleader/captain-kube/wiki/Installation)
