@@ -11,3 +11,6 @@
 ```sh
 $ slctl p install github.com/softleader/captain-kube -fv
 ```
+
+## CapUI
+
