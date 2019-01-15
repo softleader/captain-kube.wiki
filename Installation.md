@@ -20,17 +20,21 @@ CapUI 有兩種安裝方式: Embedded 及 Standalone
 
 ### Embedded
 
-Embedded CapUI 包含在 [Captain-Kube Chart](#captain-kube-chart) 中, install chart 時修改以下參數:
+Embedded CapUI 包含在 [Captain-Kube Chart](#captain-kube-chart) 中, 此模式適用於 [Single-Cluster-Mode](https://github.com/softleader/captain-kube/wiki/Recipe:-Single-Cluster-Mode)
+
+Helm install chart 時修改以下參數即可啟動:
 
 - `.Values.capui.enabled` - 設定為 `true` 
 - `.Values.capui.context` - 調整內容
 - `.Values.capui.ingress.path` - 調整 expose 的 ingress path (Optional)
 
-在 Embedded 模式中, CapUI 只負責當前的 Kubernetes 環境, Context 不能切換, 此模式適用於 [Single-Cluster-Mode](https://github.com/softleader/captain-kube/wiki/Recipe:-Single-Cluster-Mode)
+在 Embedded 模式中, CapUI 只負責當前的 Kubernetes 環境, Context 不能切換
 
 ### Standalone
 
-Embedded CapUI 獨立於 Kubernetes 外, 是透過 Docker Compose 來啟動, 執行以下命令取得 `docker-compose.yml`
+Embedded CapUI 獨立於 Kubernetes 外, 是透過 Docker Compose 來啟動, 此模式適用於 [Recipe: Multi Cluster Mode](https://github.com/softleader/captain-kube/wiki/Recipe:-Multi-Cluster-Mode)
+
+執行以下命令以取得 `docker-compose.yml`
 
 ```sh
 # 取得 docker image
