@@ -39,3 +39,24 @@ docker pull softleader/capui
 # 取得 docker-compose.yml 到當前的目錄
 docker run -v $(pwd):/data --entrypoint=sh softleader/capui -c "cp /docker-compose.yml /data"
 ```
+
+接著編輯 `docker-compose.yml`
+
+```yml
+version: '3'
+services:
+    ...
+    command: "--active-ctx choose-a-context"
+    environment:
+      - CAPUI_CTX_named-a-context=--endpoint changeit --retag-to changeit --retag-from hub.softleader.com.tw
+      - CAPUI_CTX_another-context=...
+    ports:
+      - 8080:8080
+```
+
+修改以下參數:
+
+- `--active-ctx` - 每次啟動時的 context
+- `CAPUI_CTX_named-a-context` - 取個名字覆蓋掉 `named-a-context` 這幾個字眼
+- `CAPUI_CTX_another-context` - 增加更多的 context
+- `- 8080:8080` - Binding 的 port, 如要改成 10080 則修改成: `18080:8080`
