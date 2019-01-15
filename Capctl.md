@@ -135,3 +135,38 @@ capctl 提供了一次控制所有 node 上 docker 的能力
 run `docker system prune -f` to current host and all worker nodes as well
 
 	$ slctl cap prune -e CAPTAIN_ENDPOINT
+
+## Context
+
+Context 抽象化了 flags, 你可以視一個 context 為一組環境設定
+將配置好的 context 啟用後, 會在執行任何 command 前被載入, command 使用的順序為:
+
+	1. 當前 command 執行時所傳入的 flag
+	2. 啟用中的 context-flags
+	3. 環境變數的設定
+
+`slctl cap ctx` 指令可以快速的在不同 context 之間切換
+
+	$ slctl cap ctx         : 互動式的快速切換 context
+	$ slctl cap ctx <NAME>  : 切換 context 到 <NAME>
+	$ slctl cap ctx -       : 切換到前一個 context
+	$ slctl cap ctx --off   : 清空當前的 context
+
+傳入 `--ls` 可以列出所有 context 及其 context-flags
+配合 `--width` 可以指定顯示的字數 (預設100), `--width 0` 為不限長度, 即完整顯示
+
+	$ slctl cap ctx --ls
+	$ slctl cap ctx --ls --width 0
+
+傳入 '--add' 可以新增 context, 結合 '--force' 可以強制複寫已存在的 context
+使用上需先接著一組 double-dash (--), 之後再給予1到數個 context-flags
+
+	$ slctl cap ctx -a <NAME> -- <CONTEXT_FLAGS...>
+	$ slctl cap ctx -a local -f -- -e localhost --endpoint-port 30051
+
+傳入 `--delete` 或 `--rename` 可以刪除或重新命名 context:
+
+	$ slctl cap ctx -d <NAME>             : 刪除 context <NAME>
+	$ slctl cap ctx -d .                  : 刪除當前的 context
+	$ slctl cap ctx -r <NAME>=<NEW_NAME>  : 重新命名 <NAME> 成 <NEW_NAME>
+	$ slctl cap ctx -r .=<NEW_NAME>       : 重新命名當前的 context name 成 <NEW_NAME>
