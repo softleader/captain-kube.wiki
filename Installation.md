@@ -24,8 +24,10 @@ Embedded CapUI 包含在 [Captain-Kube Chart](#captain-kube-chart) 中, install 
 
 - `.Values.capui.enabled` - 設定為 `true` 
 - `.Values.capui.context` - 調整內容
+- `.Values.capui.ingress.path` - 調整 expose 的 ingress path (Optional)
 
 在 Embedded 模式中, CapUI 只負責當前的 Kubernetes 環境, Context 不能切換
 
 ### Standalone
+
 
