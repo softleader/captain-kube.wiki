@@ -1,1 +1,13 @@
+## Captain-Kube Chart
+
 最新版本的 Captain-Kube Chart 可以在 [softleader/captain-kube/tree/helm-chart](https://github.com/softleader/captain-kube/tree/helm-chart) 找到, 下載後 install 到 Kubernetes 即可使用
+
+## Capctl
+
+所有 Capctl 執行檔都會發佈並保留在 [Releases page](https://github.com/softleader/captain-kube/releases), 選擇版本及對應 OS 的執行檔, 下載後將其解壓縮並加入 PATH 中即可使用
+
+除了直接下載外, 松凌工程師推薦透過 [Slctl](https://github.com/softleader/slctl) 來安裝
+
+```sh
+$ slctl p install github.com/softleader/captain-kube -fv
+```
