@@ -1,4 +1,4 @@
-![](https://github.com/softleader/captain-kube/blob/master/docs/captainkube-01.svg)
+![](https://github.com/softleader/captain-kube/blob/wiki/images/banner.svg)
 
 每一家建置在 Kubernetes 上的 Container 管理平台都有自己的部署工具或 Command line tool, 如 Google Helm 的 `helm`, IMB Cloud Private 的 `bx pr` 等.
 
