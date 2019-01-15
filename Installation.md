@@ -34,10 +34,10 @@ Embedded CapUI 獨立於 Kubernetes 外, 是透過 Docker Compose 來啟動, 執
 
 ```sh
 # 取得 docker image
-docker pull softleader/capui
+$ docker pull softleader/capui
 
 # 取得 docker-compose.yml 到當前的目錄
-docker run -v $(pwd):/data --entrypoint=sh softleader/capui -c "cp /docker-compose.yml /data"
+$ docker run -v $(pwd):/data --entrypoint=sh softleader/capui -c "cp /docker-compose.yml /data"
 ```
 
 接著編輯 `docker-compose.yml`
@@ -60,3 +60,9 @@ services:
 - `CAPUI_CTX_named-a-context` - 取個名字覆蓋掉 `named-a-context` 這幾個字眼
 - `CAPUI_CTX_another-context` - 增加更多的 context
 - `- 8080:8080` - Binding 的 port, 如修改成 `18080:8080` 則會在 10080 port 上啟動 CapUI
+
+修改儲存後, 執行以下命令啟動 CapUI
+
+```sh
+$ docker-compose up -d
+```
