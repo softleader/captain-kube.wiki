@@ -20,7 +20,7 @@ CapUI 有兩種安裝方式: Embedded 及 Standalone
 
 ### Embedded
 
-Embedded CapUI 包含在 [Captain-Kube Chart](#captain-kube-chart) 中, 此模式適用於 [Single-Cluster-Mode](https://github.com/softleader/captain-kube/wiki/Recipe:-Single-Cluster-Mode)
+Embedded CapUI 包含在 [Captain-Kube Chart](#captain-kube-chart) 中, 此模式適用於 [Recipe: Single Cluster Mode](https://github.com/softleader/captain-kube/wiki/Recipe:-Single-Cluster-Mode)
 
 Helm install chart 時修改以下參數即可啟動:
 
