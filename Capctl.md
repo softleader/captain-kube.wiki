@@ -111,6 +111,6 @@ flags 可以自由的混搭使用, 你也可以使用 '>' 再將產生的 script
 	$ slctl cap script CHART... -e CAPTAIN_ENDPOINT -prsl
 	$ slctl cap script CHART... -e CAPTAIN_ENDPOINT -sl > save-and-load.sh
 
-結合 '--diff' 可以只產生差異 image 的 script
+結合 `--diff` 可以只產生差異 image 的 script
 
 	$ slctl cap script CHART ANOTHER_CHART -e CAPTAIN_ENDPOINT -prsld
