@@ -11,8 +11,7 @@ $ slctl cap version
 
 ## Chart controls
 
-capctl 提供了許多 helm chart 壓縮檔更多的控制命令
-
+capctl 提供了許多 helm chart 壓縮檔的控制命令
 
 ### install
 
@@ -126,3 +125,13 @@ flags 可以自由的混搭使用, 你也可以使用 '>' 再將產生的 script
 如果需要在產生 script 前修改 values.yaml 中任何參數, 可以傳入 `--set key1=val1,key2=val2`
 
 	$ slctl cap script CHART... -e CAPTAIN_ENDPOINT --set ingress.enabled=true
+
+## Docker controls
+
+capctl 提供了一次控制所有 node 上 docker 的能力
+
+### prune
+
+run `docker system prune -f` to current host and all worker nodes as well
+
+	$ slctl cap prune -e CAPTAIN_ENDPOINT
