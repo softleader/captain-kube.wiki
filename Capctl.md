@@ -59,7 +59,7 @@ Pre-Procedures 跟 Post-Procedures 均可混合使用
 
 如果需要在 pull 前修改 values.yaml 中任何參數, 可以傳入 `--set key1=val1,key2=val2`
 
-	$ {{.}} pull CHART... --set ingress.enabled=true
+	$ slctl cap pull CHART... --set ingress.enabled=true
 
 ### save
 
@@ -75,7 +75,7 @@ Pre-Procedures 跟 Post-Procedures 均可混合使用
 
 如果需要在 save 前修改 values.yaml 中任何參數, 可以傳入 `--set key1=val1,key2=val2`
 
-	$ {{.}} save CHART... --set ingress.enabled=true
+	$ slctl cap save CHART... --set ingress.enabled=true
 
 ### retag
 
@@ -125,4 +125,4 @@ flags 可以自由的混搭使用, 你也可以使用 '>' 再將產生的 script
 
 如果需要在產生 script 前修改 values.yaml 中任何參數, 可以傳入 `--set key1=val1,key2=val2`
 
-	$ {{.}} script CHART... -e CAPTAIN_ENDPOINT --set ingress.enabled=true
+	$ slctl cap script CHART... -e CAPTAIN_ENDPOINT --set ingress.enabled=true
