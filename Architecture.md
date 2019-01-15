@@ -19,4 +19,4 @@ Caplet 是跑在 Kubernetes 的每台 Worker Node 上的 Daemon, 負責執行 Ca
 
 ## Next
 
-你可以閱讀不同的配置方式: [Recipe: Single Cluster Mode](https://github.com/softleader/captain-kube/wiki/Recipe:-Single-Cluster-Mode) 及 [Recipe: Multi Cluster Mode](https://github.com/softleader/captain-kube/wiki/Recipe:-Multi-Cluster-Mode), 或直接開始[安裝](https://github.com/softleader/captain-kube/wiki/Installation)
+請試著了解不同的 Captain-Kube 配置方式: [Recipe: Single Cluster Mode](https://github.com/softleader/captain-kube/wiki/Recipe:-Single-Cluster-Mode) 及 [Recipe: Multi Cluster Mode](https://github.com/softleader/captain-kube/wiki/Recipe:-Multi-Cluster-Mode), 或直接開始[安裝](https://github.com/softleader/captain-kube/wiki/Installation)
