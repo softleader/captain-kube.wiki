@@ -6,7 +6,7 @@
 
 | Component | Rule | Default Ports | Access type |
 |-----|-----|-----|-----|
-| CapUI | Pull images from SoftLeader registry | hub.softleader.com.tw:443 | outgoing |
+| CapUI | Pull images from SoftLeader registry | 443 | outgoing |
 | CapUI | Access client registry | 5000 | outgoing |
 | CapUI | Communicate with Captain | 30051 | outgoing |
 | CapUI | For user access UI | 8080 | incoming |
