@@ -18,5 +18,5 @@
 | Component | Port Range | Destination |
 |-----|-----|-----|
 | CapUI | 443 | hub.softleader.com.tw |
-| CapUI | 5000 | client private registry |
-| Caplet | 5000 | client private registry |
+| CapUI | 5000 | client docker registry |
+| Caplet | 5000 | client docker registry |
