@@ -8,5 +8,5 @@
 |-----|-----|-----|-----|
 | CapUI | Pull images from SoftLeader registry | 443 | outgoing |
 | CapUI | Access client registry | 5000 | outgoing |
-| CapUI | For user access UI | 443 | incoming |
+| Kubernetes | For user access UI | 443 | incoming |
 | Caplet | Access client registry | 5000 | outgoing |
