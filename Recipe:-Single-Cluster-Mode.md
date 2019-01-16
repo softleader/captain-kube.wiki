@@ -4,9 +4,19 @@
 
 ## Port access
 
-| Component | Kubernetes Node | Rule | Default Ports | Access type |
-|-----|-----|-----|-----|-----|
-| CapUI | Worker Node | Pull images from SoftLeader registry | 443 | outgoing |
-| CapUI | Worker Node | Access client registry | 5000 | outgoing |
-| CapUI | Proxy Node | For users access UI | 443 | incoming |
-| Caplet | Worker Node | Access client registry | 5000 | outgoing |
+- Outbound rules - allowing traffic inside the cluster.
+- Inbound rules - allowing traffic from outside the cluster.
+
+### Inbound rules
+
+| Component | Port Range | Source |
+|-----|-----|-----|
+| CapUI | 443 | every users |
+
+### Outbound rules
+
+| Component | Port Range | Destination |
+|-----|-----|-----|
+| CapUI | 443 | hub.softleader.com.tw |
+| CapUI | 5000 | client private registry |
+| Caplet | 5000 | client private registry |
