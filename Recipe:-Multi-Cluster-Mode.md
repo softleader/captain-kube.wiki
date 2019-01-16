@@ -4,7 +4,8 @@
 
 ## Port access types
 
-Internal - port must be open to allow connections inside the cluster.
-External - port must be open to allow connections from outside the cluster.
+- Internal - port must be open to allow connections inside the cluster.
+- External - port must be open to allow connections from outside the cluster.
+
 | Component | Default Ports | Access type |
 |-----|-----|-----|
