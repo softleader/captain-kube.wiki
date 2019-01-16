@@ -4,16 +4,20 @@
 
 ## Port access
 
-Network ACL outbound rules allowing traffic on port 80 or port 443 to the destination IP address
-Network ACL inbound rules allowing traffic on ephemeral ports (1024-65535)
+- Outbound rules - allowing traffic inside the cluster.
+- Inbound rules - allowing traffic from outside the cluster.
+
 ### Inbound rules
+
+| Component | Port Range | Source |
+|-----|-----|-----|
+| CapUI | 8080 | every users |
 
 ### Outbound rules
 
-| Component | Port Range | Access type | Source | Destination |
-|-----|-----|-----|-----|-----|
-| CapUI | 443 | outbound | - | hub.softleader.com.tw  |
-| CapUI | 5000 | outbound |
-| CapUI | 30051 | outbound |
-| CapUI | 8080 | inbound |
-| Caplet | 5000 | outbound |
+| Component | Port Range | Destination |
+|-----|-----|-----|
+| CapUI | 443 | hub.softleader.com.tw |
+| CapUI | 5000 | client private registry |
+| CapUI | 30051 | kubernetes proxy node |
+| Caplet | 5000 | client private registry |
