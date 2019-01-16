@@ -5,7 +5,7 @@
 ## Port access
 
 | Component | Kubernetes Node | Rule | Default Ports | Access type |
-|-----|-----|-----|-----|
+|-----|-----|-----|-----|-----|
 | CapUI | Proxy Node | Pull images from SoftLeader registry | 443 | outgoing |
 | CapUI | Worker Node | Access client registry | 5000 | outgoing |
 | CapUI | Proxy Node | For user access UI | 443 | incoming |
