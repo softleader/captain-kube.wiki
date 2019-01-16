@@ -4,10 +4,16 @@
 
 ## Port access
 
-| Component | Rule | Default Ports | Access type |
-|-----|-----|-----|-----|
-| CapUI | Pull images from SoftLeader registry | 443 | outgoing |
-| CapUI | Access client registry | 5000 | outgoing |
-| CapUI | Communicate with Captain | 30051 | outgoing |
-| CapUI | For user access UI | 8080 | incoming |
-| Caplet | Access client registry | 5000 | outgoing |
+Network ACL outbound rules allowing traffic on port 80 or port 443 to the destination IP address
+Network ACL inbound rules allowing traffic on ephemeral ports (1024-65535)
+### Inbound rules
+
+### Outbound rules
+
+| Component | Port Range | Access type | Source | Destination |
+|-----|-----|-----|-----|-----|
+| CapUI | 443 | outbound | - | hub.softleader.com.tw  |
+| CapUI | 5000 | outbound |
+| CapUI | 30051 | outbound |
+| CapUI | 8080 | inbound |
+| Caplet | 5000 | outbound |
