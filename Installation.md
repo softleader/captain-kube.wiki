@@ -11,7 +11,7 @@ Chart 中包含了 Captain, Caplet 以及一個 embedded CapUI
 除了直接下載外, 松凌工程師推薦透過 [slctl](https://github.com/softleader/slctl) 來安裝
 
 ```sh
-$ slctl p install github.com/softleader/captain-kube -fv
+$ slctl p install github.com/softleader/captain-kube -f
 ```
 
 閱讀 [Capctl](https://github.com/softleader/captain-kube/wiki/Capctl) 了解更詳細的使用情境
