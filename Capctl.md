@@ -29,6 +29,7 @@ capctl 提供了許多 helm chart 壓縮檔的控制命令
 在上傳 Chart 之前, 支援以下 Pre-Procedures:
 
 `--pull` : 拉取 Chart 中的 image
+
 `--retag-from` 及 `--retag-to` : 將 Chart 中的 image tag 成指定 host 並推入該 docker registry
 
 	$ slctl cap install CHART... -e CAPTAIN_ENDPOINT -p
@@ -41,8 +42,7 @@ capctl 提供了許多 helm chart 壓縮檔的控制命令
 	$ slctl cap install CHART... -e CAPTAIN_ENDPOINT -s
 	$ slctl cap install CHART... -e CAPTAIN_ENDPOINT -s -f hub.softleader.com.tw -t client-registry:5000
 
-Pre-Procedures 跟 Post-Procedures 均可混合使用
-亦可結合 `--reg-*` 開頭的 flags 指定 docker registry 的認證資訊
+Pre-Procedures 跟 Post-Procedures 均可混合使用, 亦可結合 `--reg-*` 開頭的 flags 指定 docker registry 的認證資訊
 
 	$ slctl cap install CHART... -e CAPTAIN_ENDPOINT -ps --reg-pass SECRET
 
