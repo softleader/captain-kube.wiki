@@ -43,7 +43,7 @@ Embedded CapUI 獨立於 Kubernetes 外, 是透過 Docker Compose 來啟動, 此
 $ docker pull softleader/capui
 
 # 取得 docker-compose.yml 到當前的目錄
-$ docker run -v $(pwd):/data --entrypoint=sh softleader/capui -c "cp /docker-compose.yml /data"
+$ docker run —-rm -v $(pwd):/data --entrypoint=sh softleader/capui -c "cp /docker-compose.yml /data"
 ```
 
 接著編輯 `docker-compose.yml`
