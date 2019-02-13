@@ -126,6 +126,15 @@ flags 可以自由的混搭使用, 你也可以使用 '>' 再將產生的 script
 
 	$ slctl cap script CHART... -e CAPTAIN_ENDPOINT --set ingress.enabled=true
 
+若 `--endpoint` 不指定則可在當前執行環境下產生 script, 而不是交給 Captain 執行
+但請注意當前環境也必須要有產生 script 的必要 package
+
+	$ slctl cap script CHART...
+
+可以結合 `slctl cap ctx` 指令: 清空 context, 執行 script 後, 再切回原 context
+
+	$ slctl cap ctx --off && slctl cap script CHART... && slctl cap ctx -
+
 ## Docker controls
 
 capctl 提供了一次控制所有 node 上 docker 的能力
