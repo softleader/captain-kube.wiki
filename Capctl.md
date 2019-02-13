@@ -230,8 +230,7 @@ Context 抽象化了 flags, 你可以視一個 context 為一組環境設定
 	$ slctl cap ctx --ls
 	$ slctl cap ctx --ls --width 0
 
-傳入 `--add` 可以新增 context, 結合 '--force' 可以強制複寫已存在的 context
-使用上需先接著一組 double-dash (--), 之後再給予1到數個 context-flags
+傳入 `--add` 可以新增 context, 結合 `--force` 可以強制複寫已存在的 context, 使用上需先接著一組 double-dash (`--`), 之後再給予1到數個 context-flags
 
 	$ slctl cap ctx -a <NAME> -- <CONTEXT_FLAGS...>
 	$ slctl cap ctx -a local -f -- -e localhost --endpoint-port 30051
