@@ -145,6 +145,70 @@ run `docker system prune -f` to current host and all worker nodes as well
 
 	$ slctl cap prune -e CAPTAIN_ENDPOINT
 
+### rmi
+
+刪除一個或多個 docker image
+
+使用 `--endpoint` 指定刪除的 Captain Endpoint
+
+	$ slctl cap rmi IMAGE:TAG... -e CAPTAIN_ENDPOINT
+
+IMAGE 中可以使用 * 做模糊查詢, 如刪除包含 gateway 字眼的 image
+
+	$ slctl cap rmi hub.softleader.com.tw/*gateway*:TAG -e CAPTAIN_ENDPOINT
+
+TAG 必須要指定, 可以是絕對條件或是 Semver2 的範圍條件 (https://devhints.io/semver)
+
+	$ slctl cap rmi IMAGE:2.1.3 -e CAPTAIN_ENDPOINT
+	$ slctl cap rmi IMAGE:^2.1.3 -e CAPTAIN_ENDPOINT
+	$ slctl cap rmi IMAGE:~2.1.3 -e CAPTAIN_ENDPOINT
+
+傳入 `--force` 就算當前還有開啟 Container, 都強制刪除
+
+	$ slctl cap rmi IMAGE:TAG -e CAPTAIN_ENDPOINT --force
+
+傳入 `--dry-run` 可以模擬真實的 rmi, 但不會真的刪除, 通常可以用來檢視 TAG 的 Semver2 範圍條件是否符合預期
+
+	$ slctl cap rmi IMAGE:<=2.0.0 -e CAPTAIN_ENDPOINT --dry-run
+
+若 `--endpoint` 不指定則可在當前執行環境下執行 rmi, 而不是 Kubernetes cluster
+
+	$ slctl cap rmi IMAGE:TAG...
+
+可以結合 `slctl cap ctx` 指令: 清空 context, 執行 rmi 後, 再切回原 context
+
+	$ slctl cap ctx --off && slctl cap rmi IMAGE:TAG... && slctl cap ctx -
+
+### rmc
+
+刪除所有 node 上一個或多個 Chart 中的所有 image
+
+使用 `--endpoint` 指定刪除的 Captain Endpoint
+
+	$ slctl cap rmc CHART... -e CAPTAIN_ENDPOINT
+
+傳入 `--range` 指定 TAG Semver2 的範圍條件 (https://devhints.io/semver)
+
+	$ slctl cap rmc CHART... -e CAPTAIN_ENDPOINT -r "<"
+	$ slctl cap rmc CHART... -e CAPTAIN_ENDPOINT -r ^
+	$ slctl cap rmc CHART... -e CAPTAIN_ENDPOINT -r ~
+
+傳入 `--retag-from` 及 `--retag-to` 可以刪除 retag 後的 image
+
+	$ slctl cap rmc CHART... -e CAPTAIN_ENDPOINT -f hub.softleader.com.tw -t client-registry:5000
+
+如果需要在 rmc 前修改 values.yaml 中任何參數, 可以傳入 '--set key1=val1,key2=val2'
+
+	$ slctl cap rmc CHART... -e CAPTAIN_ENDPOINT --set ingress.enabled=true
+
+傳入 `--force` 就算當前還有開啟 Container, 都強制刪除
+
+	$ slctl cap rmc CHART... -e CAPTAIN_ENDPOINT --force
+
+傳入 `--dry-run` 可以模擬真實的 rmi, 但不會真的刪除, 通常可以用來檢視 TAG 的 Semver2 範圍條件是否符合預期
+
+	$ slctl cap rmc CHART... -e CAPTAIN_ENDPOINT --dry-run
+
 ## Context
 
 Context 抽象化了 flags, 你可以視一個 context 為一組環境設定
@@ -167,7 +231,7 @@ Context 抽象化了 flags, 你可以視一個 context 為一組環境設定
 	$ slctl cap ctx --ls
 	$ slctl cap ctx --ls --width 0
 
-傳入 '--add' 可以新增 context, 結合 '--force' 可以強制複寫已存在的 context
+傳入 `--add` 可以新增 context, 結合 '--force' 可以強制複寫已存在的 context
 使用上需先接著一組 double-dash (--), 之後再給予1到數個 context-flags
 
 	$ slctl cap ctx -a <NAME> -- <CONTEXT_FLAGS...>
