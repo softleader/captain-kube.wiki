@@ -20,4 +20,4 @@ docker run -it --rm namely/grpc-cli \
 	call CAPTAIN_ENDPOINT:PORT softleader.captainkube.v2.Captain.Version ""
 ```
 
-> see more details: https://github.com/grpc/grpc/blob/master/doc/command_line_tool.md#usage
+> [click](https://github.com/grpc/grpc/blob/master/doc/command_line_tool.md#usage) to see more details
