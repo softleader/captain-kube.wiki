@@ -9,13 +9,15 @@ docker pull namely/grpc-cli
 - 列表 Captain gRPC
 
 ```sh
-docker run -i --rm namely/grpc-cli ls CAPTAIN_ENDPOINT:PORT -l
+docker run -i --rm namely/grpc-cli \
+	ls CAPTAIN_ENDPOINT:PORT -l
 ```
 
 - 查詢 Captain, Caplets 版本
 
 ```sh
-docker run -it --rm namely/grpc-cli call CAPTAIN_ENDPOINT:PORT softleader.captainkube.v2.Captain.Version ""
+docker run -it --rm namely/grpc-cli \
+	call CAPTAIN_ENDPOINT:PORT softleader.captainkube.v2.Captain.Version ""
 ```
 
 > see more details: https://github.com/grpc/grpc/blob/master/doc/command_line_tool.md#usage
