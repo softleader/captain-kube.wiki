@@ -6,7 +6,7 @@ docker pull namely/grpc-cli
 
 ## Usage
 
-- 列表 Captain gRPC
+- 列表 Captain gRPC 服務清單
 
 ```sh
 docker run -i --rm namely/grpc-cli \
