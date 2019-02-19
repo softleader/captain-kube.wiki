@@ -25,6 +25,6 @@ docker run -i --rm namely/grpc-cli \
 ```sh
 docker run -i --rm namely/grpc-cli \
 	call CAPTAIN_ENDPOINT:PORT softleader.captainkube.v2.Captain.InstallChart --json_intput \
-	'{"chart":{"fileName":"softleader-pv-1.0.0.tgz","contentHex":"<hex-string>","file_size":2167},"tiller":{"endpoint":"localhost","username":"admin","password":"admin","account":"mycluster Account","skip_ssl_validation":true},"timeout":1800,"retag":{},"registry_auth":{"Username":"client","Password":"poweredbysoftleader"},"verbose":true}'
+	'{"chart":{"fileName":"mychart.tgz","contentHex":"<hex-string>","file_size":2167},"tiller":{"endpoint":"localhost","username":"...","password":"...","account":"mycluster Account","skip_ssl_validation":true},"timeout":1800,"retag":{},"registry_auth":{"Username":"...","Password":"..."},"verbose":true}'
 ```
 > [click](https://github.com/grpc/grpc/blob/master/doc/command_line_tool.md#usage) to see more details
