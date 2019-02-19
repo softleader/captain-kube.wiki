@@ -1,4 +1,4 @@
-## CapUI
+## through CapUI
 
 CapUI 提了一個隱藏的 api 以檢查所有 contexts 的連線及其版本 
 
