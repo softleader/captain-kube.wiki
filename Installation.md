@@ -17,7 +17,7 @@ docker save softleader/captain softleader/caplet softleader/capui -o captain-kub
 # 上傳到目標電腦上
 scp captain-kube.tar user@host:/some-path
 
-# 載入 docker
+# 在目標電腦上將 image 匯入 docker
 ssh user@host docker load -i /some-path captain-kube.tar
 ```
 
