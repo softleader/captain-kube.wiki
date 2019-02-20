@@ -21,13 +21,15 @@ scp captain-kube.tar user@host:/some-path
 ssh user@host docker load -i /some-path captain-kube.tar
 ```
 
-## Captain-Kube Chart
+## Captain-Kube Helm Chart
 
 最新版本的 Captain-Kube Chart 可以在 [softleader/captain-kube/tree/helm-chart](https://github.com/softleader/captain-kube/tree/helm-chart) 找到, 下載後 install 到 Kubernetes 即可使用
 
 Chart 中包含了 Captain, Caplet 以及一個 embedded CapUI
 
-## Capctl
+## Cap Interfaces
+
+### Capctl
 
 所有 `capctl` 執行檔都會發佈並保留在 [Releases page](https://github.com/softleader/captain-kube/releases), 選擇版本及對應 OS 的執行檔, 下載後將其解壓縮並加入 PATH 中即可使用
 
@@ -39,11 +41,11 @@ $ slctl p install github.com/softleader/captain-kube -f
 
 閱讀 [Capctl](https://github.com/softleader/captain-kube/wiki/Capctl) 了解更詳細的使用情境
 
-## CapUI
+### CapUI
 
 CapUI 有兩種安裝方式: Embedded 及 Standalone
 
-### Embedded
+#### Embedded
 
 Embedded CapUI 包含在 [Captain-Kube Chart](#captain-kube-chart) 中, 此模式適用於 [Recipe: Single Cluster Mode](https://github.com/softleader/captain-kube/wiki/Recipe:-Single-Cluster-Mode)
 
@@ -55,7 +57,7 @@ Helm install chart 時修改以下參數即可啟動:
 
 在 Embedded 模式中, CapUI 只負責當前的 Kubernetes 環境, Context 不能切換
 
-### Standalone
+#### Standalone
 
 Embedded CapUI 獨立於 Kubernetes 外, 是透過 Docker Compose 來啟動, 此模式適用於 [Recipe: Multi Cluster Mode](https://github.com/softleader/captain-kube/wiki/Recipe:-Multi-Cluster-Mode)
 
