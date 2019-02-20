@@ -1,3 +1,26 @@
+## Images
+
+所有程式都已經打包成 Docker Image:
+
+```sh
+docker pull softleader/captain
+docker pull softleader/caplet
+docker pull softleader/capui
+```
+
+如果要安裝的環境沒有網路, 請先將 image 手動匯入安裝電腦的 docker 中:
+
+```sh
+# 將 image 儲存成 captain-kube.tar 檔案
+docker save softleader/captain softleader/caplet softleader/capui -o captain-kube.tar
+
+# 上傳到目標電腦上
+scp captain-kube.tar user@host:/some-path
+
+# 載入 docker
+ssh user@host docker load -i /some-path captain-kube.tar
+```
+
 ## Captain-Kube Chart
 
 最新版本的 Captain-Kube Chart 可以在 [softleader/captain-kube/tree/helm-chart](https://github.com/softleader/captain-kube/tree/helm-chart) 找到, 下載後 install 到 Kubernetes 即可使用
