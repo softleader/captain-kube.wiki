@@ -1,4 +1,4 @@
-## Images
+## Prerequisite
 
 所有程式都已經打包成 Docker Image:
 
