@@ -19,5 +19,5 @@
 |-----|-----|-----|
 | CapUI | 443 | hub.softleader.com.tw |
 | CapUI | 5000 | client docker registry |
-| CapUI | 30051 | kubernetes management node (Management-VIP if you running in cluster master mode) |
+| CapUI | 30051 | kubernetes management node (Management VIP if you running in cluster master mode) |
 | Caplet | 5000 | client docker registry |
