@@ -6,7 +6,7 @@ Capctl 是 Captain-Kube 的 command line interface
 
 ```sh
 $ capctl version
-// you should see the capctl version output
+# you should see the capctl version
 ```
 
 > 如果你是透過 [slctl](https://github.com/softleader/slctl) 來安裝, 請將此篇列的所有指令 `capctl` 都改為 `slctl cap` 來執行
