@@ -1,4 +1,4 @@
-### Q: Captain-Kube UI 或 Command 在控制 K8s Cluster 好像怪怪的, 該怎麼快速重啟每台 Worker 上的 caplet?
+### Q: 該怎麼快速重啟一個 K8s Cluster 中所有 Worker 上的 caplet?
 
 首先需要一台能連到該 K8s Cluster, 且安裝了 `kubectl` command, 並執行:
 
