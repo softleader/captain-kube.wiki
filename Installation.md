@@ -94,3 +94,7 @@ services:
 ```sh
 $ docker-compose up -d
 ```
+
+## Next
+
+有任何問題請參考 [FAQ](https://github.com/softleader/captain-kube/wiki/FAQ)
