@@ -1,4 +1,4 @@
-### Q: Captain-Kube 在控制 K8s Cluster 好像怪怪的, 該怎麼重啟?
+### Q: Captain-Kube UI 或 Command 在控制 K8s Cluster 好像怪怪的, 該怎麼快速重啟 Cluster 的 caplet?
 
 找一台能連到該 K8s Cluster 的透過 `kubectl` 執行:
 
