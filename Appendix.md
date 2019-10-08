@@ -3,8 +3,8 @@
 找一台能連到該 K8s Cluster 的透過 kubectl 執行:
 
 ```sh
-kubectl delete $(kubectl get pod -l app=caplet -o name -n NAMESPACE) \
-	-n NAMESPACE --force --grace-period 0
+kubectl delete --force --grace-period 0 -n NAMESPACE \
+	$(kubectl get pod -l app=caplet -o name -n NAMESPACE)
 ```
 
 > 通常 CaptainKube 是安裝在 `default` 的 NAMESPACE 
