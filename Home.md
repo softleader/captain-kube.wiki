@@ -6,4 +6,4 @@
 
 ## Next
 
-你可以試著閱讀 [Architecture](https://github.com/softleader/captain-kube/wiki/Architecture) 說明, 或直接開始[安裝](https://github.com/softleader/captain-kube/wiki/Installation)
+你可以試著閱讀 [Architecture](https://github.com/softleader/captain-kube/wiki/Architecture) 說明, 或直接開始[安裝](https://github.com/softleader/captain-kube/wiki/Installation), 有任何問題也可以先參考 [FAQ](https://github.com/softleader/captain-kube/wiki/FAQ)
