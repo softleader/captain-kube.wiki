@@ -7,4 +7,4 @@ kubectl delete --force --grace-period 0 -n NAMESPACE \
 	$(kubectl get pod -l app=caplet -o name -n NAMESPACE)
 ```
 
-> 通常 CaptainKube 是安裝在 `default` 的 NAMESPACE 
+> NAMESPACE 請修改成 Captain-Kube 安裝的 namespace, 通常會安裝在 `default`
